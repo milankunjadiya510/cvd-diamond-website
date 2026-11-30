@@ -7,8 +7,8 @@ const columns = [
     title: 'Laboratory-grown diamonds',
     links: [['Search all', '/laboratory-grown-diamonds/'], ['Your shortlist', '/shortlist/']],
   },
-  { title: 'Jewellery', links: [['Gold and silver', '/jewellery/'], ['Custom design', '/custom-design/']] },
-  { title: 'For jewellers', links: [['Trade supply', '/for-jewellers/']] },
+  { title: 'Jewelry', links: [['Gold and silver', '/jewelry/'], ['Custom design', '/custom-design/']] },
+  { title: 'For jewelers', links: [['Trade supply', '/for-jewelers/']] },
   { title: 'Help', links: [['International orders', '/international-orders/'], ['Learn', '/learn/'], ['Contact', '/contact/']] },
   { title: 'Company', links: [['Our story', '/about/']] },
 ];
@@ -39,6 +39,9 @@ const columns = [
   <div class="wrap border-t border-ivory/15 py-6 text-xs leading-relaxed">
     <p>{site.legalName} · {site.address} · GSTIN {site.gstin} · IEC {site.iec}</p>
     <p>All diamonds we sell are laboratory-grown diamonds (CVD), cut and polished in our Surat workshop.</p>
-    <p>Hours: {site.hours}. Email <a href={`mailto:${site.email}`}>{site.email}</a>.</p>
+    <p>
+      Call or WhatsApp <a href={`tel:+${site.whatsapp}`}>{site.phone}</a>. Email <a href={`mailto:${site.email}`}>{site.email}</a>.
+      Hours: {site.hours}.
+    </p>
   </div>
 </footer>

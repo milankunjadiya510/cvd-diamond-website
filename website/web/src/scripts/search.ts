@@ -65,7 +65,7 @@ function init(root: HTMLElement): void {
   function readForm(): FilterState {
     const s = emptyState();
     s.shapes = checked('shape') as FilterState['shapes'];
-    s.colours = checked('colour') as FilterState['colours'];
+    s.colours = checked('color') as FilterState['colours'];
     s.clarities = checked('clarity') as FilterState['clarities'];
     s.cuts = checked('cut') as FilterState['cuts'];
     s.polish = checked('polish') as FilterState['polish'];
@@ -84,7 +84,7 @@ function init(root: HTMLElement): void {
   }
   function writeForm(s: FilterState): void {
     const lists: Record<string, string[]> = {
-      shape: s.shapes, colour: s.colours, clarity: s.clarities, cut: s.cuts, polish: s.polish,
+      shape: s.shapes, color: s.colours, clarity: s.clarities, cut: s.cuts, polish: s.polish,
       sym: s.symmetry, fluor: s.fluorescence, lab: s.labs, treat: s.treatments, view: [s.view],
     };
     form.querySelectorAll<HTMLInputElement>('input[type="checkbox"], input[type="radio"]').forEach((input) => {
@@ -163,7 +163,7 @@ function init(root: HTMLElement): void {
     const listLabel = (key: string, label: string, values: string[]) => {
       if (values.length) items.push([key, `${label}: ${values.join(', ')}`]);
     };
-    listLabel('colour', 'Colour', state.colours);
+    listLabel('color', 'Color', state.colours);
     listLabel('clarity', 'Clarity', state.clarities);
     listLabel('cut', 'Cut', state.cuts);
     listLabel('polish', 'Polish', state.polish);
@@ -196,7 +196,7 @@ function init(root: HTMLElement): void {
     };
     set('carat', rangeText(s.carat, (n) => n.toFixed(2)));
     set('price', rangeText(s.price, (n) => money(n, 'USD')));
-    set('colour', s.colours.length ? s.colours.join(', ') : null);
+    set('color', s.colours.length ? s.colours.join(', ') : null);
     set('clarity', s.clarities.length ? s.clarities.join(', ') : null);
     set('cut', s.cuts.length ? s.cuts.join(', ') : null);
     const more = activeCount({ ...s, shapes: [], carat: {}, price: {}, colours: [], clarities: [], cuts: [] });
@@ -271,7 +271,7 @@ function init(root: HTMLElement): void {
       const [key, value] = (remove.dataset.remove ?? '').split(':');
       if (key === 'shape') state.shapes = state.shapes.filter((s) => s !== value);
       const lists: Record<string, keyof FilterState> = {
-        colour: 'colours', clarity: 'clarities', cut: 'cuts', polish: 'polish', sym: 'symmetry',
+        color: 'colours', clarity: 'clarities', cut: 'cuts', polish: 'polish', sym: 'symmetry',
         fluor: 'fluorescence', lab: 'labs', treat: 'treatments',
       };
       if (key in lists) (state[lists[key]] as string[]) = [];

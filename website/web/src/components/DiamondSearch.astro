@@ -72,13 +72,13 @@ const grades = ['Excellent', 'Very good', 'Good'];
       </div>
 
       <div class="filter-group">
-        <span class="filter-label">Colour</span>
+        <span class="filter-label">Color</span>
         <details class="dd" data-dropdown>
-          <summary><span data-summary="colour">All</span></summary>
+          <summary><span data-summary="color">All</span></summary>
           <fieldset class="dd-panel">
-            <legend class="sr-only">Colour</legend>
-            {COLOURS.map((c) => <label class="chip"><input type="checkbox" name="colour" value={c} /><span>{c}</span></label>)}
-            <p class="mt-1 text-xs text-muted">D is colourless; each step after it has slightly more colour.</p>
+            <legend class="sr-only">Color</legend>
+            {COLOURS.map((c) => <label class="chip"><input type="checkbox" name="color" value={c} /><span>{c}</span></label>)}
+            <p class="mt-1 text-xs text-muted">D is colorless; each step after it has slightly more color.</p>
           </fieldset>
         </details>
       </div>
@@ -197,8 +197,8 @@ const grades = ['Excellent', 'Very good', 'Good'];
     <div id="bulk" class="bulk-bar" hidden>
       <p id="bulk-summary" class="text-sm"></p>
       <div class="flex flex-wrap items-center gap-2">
-        <label class="mr-2 flex items-center gap-2 text-sm"><input id="bulk-trade" type="checkbox" /> I'm a jeweller: ask for trade prices</label>
-        <a id="bulk-wa" class="btn btn-sm btn-wa" target="_blank" rel="noopener">Enquire on WhatsApp</a>
+        <label class="mr-2 flex items-center gap-2 text-sm"><input id="bulk-trade" type="checkbox" /> I'm a jeweler: ask for trade prices</label>
+        <a id="bulk-wa" class="btn btn-sm btn-wa" target="_blank" rel="noopener">Inquire on WhatsApp</a>
         <a id="bulk-email" class="btn btn-sm">Email the list</a>
         <button id="bulk-save" type="button" class="btn btn-sm">Add to shortlist</button>
         <button id="bulk-clear" type="button" class="link-btn text-white">Clear selection</button>

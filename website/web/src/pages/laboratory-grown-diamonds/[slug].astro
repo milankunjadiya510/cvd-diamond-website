@@ -35,7 +35,7 @@ const perCt = pricePerCarat(stone);
 const sold = stone.status === 'sold';
 const message = stoneMessage(stone, url);
 const tradeMessage = stoneMessage(stone, url, true);
-const subject = `Enquiry: ${stone.id}, ${caratText(stone.carat)} ct ${shapeLabel(stone.shape).toLowerCase()}`;
+const subject = `Inquiry: ${stone.id}, ${caratText(stone.carat)} ct ${shapeLabel(stone.shape).toLowerCase()}`;
 
 // Up to four similar stones: same shape, closest weight.
 const similar = forSale(getStones())
@@ -47,7 +47,7 @@ const specs: Array<[string, string]> = [
   ['Stock number', stone.id],
   ['Shape', shapeLabel(stone.shape)],
   ['Carat weight', `${caratText(stone.carat)} ct`],
-  ['Colour', stone.colour],
+  ['Color', stone.colour],
   ['Clarity', stone.clarity],
   ...(stone.cut ? [['Cut', stone.cut] as [string, string]] : []),
   ['Polish', stone.polish],
@@ -58,13 +58,13 @@ const specs: Array<[string, string]> = [
   ['Table', `${stone.tablePct}%`],
   ['Depth', `${stone.depthPct}%`],
   ['Certificate', `${stone.lab} ${stone.reportNo}`],
-  ['Growth method', 'CVD (chemical vapour deposition)'],
+  ['Growth method', 'CVD (chemical vapor deposition)'],
   ['Treatment', treatmentText(stone.treatment)],
 ];
 
-const description = `${stone.lab}-certified ${name}, ${stone.colour} colour, ${stone.clarity} clarity, cut and polished in Surat. Report ${stone.reportNo}.${
+const description = `${stone.lab}-certified ${name}, ${stone.colour} color, ${stone.clarity} clarity, cut and polished in Surat. Report ${stone.reportNo}.${
   stone.priceUsd === null ? ' Price on request.' : ` US$${stone.priceUsd.toLocaleString('en-US')}.`
-} Enquire on WhatsApp or email.`;
+} Inquire on WhatsApp or email.`;
 
 const productJsonLd: Record<string, unknown> = {
   '@context': 'https://schema.org',
@@ -128,10 +128,10 @@ const productJsonLd: Record<string, unknown> = {
       <div>
         <p class="eyebrow">Stock no. {stone.id} · {sold ? 'Sold' : stone.status === 'on-hold' ? 'On hold' : 'In stock'}</p>
         <h1 class="mt-2 text-3xl">{name}</h1>
-        <p class="mt-2 text-muted">{stone.colour} colour · {stone.clarity} clarity · {stone.lab} certified · cut and polished in our Surat workshop</p>
+        <p class="mt-2 text-muted">{stone.colour} color · {stone.clarity} clarity · {stone.lab} certified · cut and polished in our Surat workshop</p>
 
         <dl class="mt-5 grid grid-cols-4 border border-line bg-white text-center">
-          {[['Carat', caratText(stone.carat)], ['Colour', stone.colour], ['Clarity', stone.clarity], [stone.cut ? 'Cut' : 'Polish', stone.cut ?? stone.polish]].map(([label, value]) => (
+          {[['Carat', caratText(stone.carat)], ['Color', stone.colour], ['Clarity', stone.clarity], [stone.cut ? 'Cut' : 'Polish', stone.cut ?? stone.polish]].map(([label, value]) => (
             <div class="border-r border-line px-2 py-2.5 last:border-r-0">
               <dt class="text-xs text-muted">{label}</dt>
               <dd class="font-semibold">{value}</dd>
@@ -153,10 +153,10 @@ const productJsonLd: Record<string, unknown> = {
                 )}
               </p>
               <p class="mt-1 text-sm">
-                <a href={whatsappLink(tradeMessage)} target="_blank" rel="noopener"><strong>Jeweller?</strong> Ask for the trade price</a>
+                <a href={whatsappLink(tradeMessage)} target="_blank" rel="noopener"><strong>Jeweler?</strong> Ask for the trade price</a>
               </p>
               <div class="mt-4 grid grid-cols-2 gap-2">
-                <a class="btn btn-wa" href={whatsappLink(message)} target="_blank" rel="noopener">Enquire on WhatsApp</a>
+                <a class="btn btn-wa" href={whatsappLink(message)} target="_blank" rel="noopener">Inquire on WhatsApp</a>
                 <a class="btn" href={emailLink(subject, message)}>Email us</a>
               </div>
               <div class="mt-3 flex flex-wrap items-center gap-3 text-sm">
@@ -165,7 +165,7 @@ const productJsonLd: Record<string, unknown> = {
                   <span class="js-save-label">Add to shortlist</span>
                 </span>
                 <button type="button" class="link-btn js-copy-link" data-url={url}>Copy link</button>
-                <a class="link-btn" href={`/custom-design/?stone=${encodeURIComponent(stone.id)}`}>Set this diamond in jewellery</a>
+                <a class="link-btn" href={`/custom-design/?stone=${encodeURIComponent(stone.id)}`}>Set this diamond in jewelry</a>
               </div>
               <details class="mt-4">
                 <summary class="cursor-pointer text-sm text-muted">See the message we'll receive</summary>
@@ -205,11 +205,11 @@ const productJsonLd: Record<string, unknown> = {
 
     <section id="grades" class="mt-8 scroll-mt-24">
       <h2 class="text-2xl">Grades</h2>
-      <h3 class="mt-5 font-sans text-sm font-semibold">Colour: {stone.colour}</h3>
+      <h3 class="mt-5 font-sans text-sm font-semibold">Color: {stone.colour}</h3>
       <div class="scale mt-2" style={`grid-template-columns: repeat(${COLOURS.length}, 1fr)`}>
         {COLOURS.map((c) => <span class={c === stone.colour ? 'is-this' : ''}>{c}</span>)}
       </div>
-      <p class="mt-2 text-sm text-muted">D is colourless. Each letter after it has slightly more colour.</p>
+      <p class="mt-2 text-sm text-muted">D is colorless. Each letter after it has slightly more color.</p>
       <h3 class="mt-6 font-sans text-sm font-semibold">Clarity: {stone.clarity}</h3>
       <div class="scale mt-2">
         {CLARITIES.map((c) => <span class={c === stone.clarity ? 'is-this' : ''}>{c}</span>)}

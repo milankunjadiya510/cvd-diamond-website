@@ -74,13 +74,13 @@ export const PRESETS: Record<string, { label: string; apply: Partial<FilterState
     label: 'Most brilliant',
     apply: { cuts: ['Ideal', 'Excellent'], polish: ['Excellent'], symmetry: ['Excellent'], fluorescence: ['None'] },
   },
-  colour: { label: 'Best colour', apply: { colours: ['D', 'E'], clarities: ['IF', 'VVS1', 'VVS2'] } },
+  color: { label: 'Best color', apply: { colours: ['D', 'E'], clarities: ['IF', 'VVS1', 'VVS2'] } },
   value: { label: 'Best value', apply: { colours: ['F', 'G', 'H'], clarities: ['VS1', 'VS2', 'SI1'] } },
 };
 
 const LIST_KEYS = {
   shapes: ['shape', SHAPE_IDS],
-  colours: ['colour', COLOURS],
+  colours: ['color', COLOURS],
   clarities: ['clarity', CLARITIES],
   cuts: ['cut', FINISH_GRADES],
   polish: ['polish', FINISH_GRADES],

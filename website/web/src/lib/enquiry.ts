@@ -17,18 +17,18 @@ export function stoneLine(s: Stone): string {
 
 export function stoneMessage(s: Stone, pageUrl: string, trade = false): string {
   return trade
-    ? `Hello, I'm a jeweller. Please send your trade price for ${stoneLine(s)}.\n${pageUrl}`
+    ? `Hello, I'm a jeweler. Please send your trade price for ${stoneLine(s)}.\n${pageUrl}`
     : `Hello, I'd like to know more about ${stoneLine(s)}.\n${pageUrl}`;
 }
 
 export function listMessage(stones: Stone[], trade = false): string {
   const lines = stones.map((s) => `• ${stoneLine(s)}`).join('\n');
   return trade
-    ? `Hello, I'm a jeweller. Please quote your trade prices for these stones:\n${lines}`
+    ? `Hello, I'm a jeweler. Please quote your trade prices for these stones:\n${lines}`
     : `Hello, I'd like to know more about these stones:\n${lines}`;
 }
 
 export const listSubject = (stones: Stone[]): string =>
-  stones.length === 1 ? `Enquiry: ${stones[0].id}` : `Enquiry about ${stones.length} laboratory-grown diamonds`;
+  stones.length === 1 ? `Inquiry: ${stones[0].id}` : `Inquiry about ${stones.length} laboratory-grown diamonds`;
 
 export const generalMessage = 'Hello, I have a question about your laboratory-grown diamonds.';

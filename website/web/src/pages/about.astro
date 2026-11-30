@@ -6,9 +6,24 @@ import { breadcrumbJsonLd } from '../lib/listing';
 
 // Facts confirmed by the business. Anything still to confirm stays in [square brackets].
 // The 40 years are the families' cutting and polishing: never suggest 40 years of laboratory-grown diamonds.
-const partners = [
-  { name: 'Milan Kunjadiya', role: 'Partner', area: '[AREA]' },
-  { name: 'Ashvin Vavadiya', role: 'Partner', area: '[AREA]' },
+interface Partner {
+  name: string;
+  area: string;
+  bio: string[];
+  linkedin?: string;
+}
+const partners: Partner[] = [
+  {
+    name: 'Milan Kunjadiya',
+    area: 'finance and accounting',
+    bio: [
+      'Milan has worked in the family business since 10th grade.',
+      'For the past four years, he has managed its finances and accounting on his own. He is now moving into the business full-time.',
+      '[EDUCATION AND EARLIER WORK]',
+    ],
+    linkedin: 'https://www.linkedin.com/in/milan-kunjadiya/',
+  },
+  { name: 'Ashvin Vavadiya', area: '[AREA]', bio: ['[SHORT BIO]'] },
 ];
 const origin = (Astro.site ?? Astro.url).origin;
 ---
@@ -50,10 +65,10 @@ const origin = (Astro.site ?? Astro.url).origin;
         <h2 id="worldwide-heading" class="text-3xl">A new generation, selling worldwide</h2>
         <p class="mt-4">
           Now the new generation of our families is taking the business worldwide. {site.brand} sells laboratory-grown
-          diamonds, and gold and silver jewellery set with them, to private buyers and jewellers around the world.
+          diamonds, and gold and silver jewelry set with them, to private buyers and jewelers around the world.
         </p>
         <p class="mt-3">
-          We buy CVD rough. Then we cut and polish every laboratory-grown diamond in our own unit. CVD (chemical vapour
+          We buy CVD rough. Then we cut and polish every laboratory-grown diamond in our own unit. CVD (chemical vapor
           deposition) is the method used to grow the rough.
         </p>
         <p class="mt-3">Each stone is sold on its own, with its own certificate from an independent lab.</p>
@@ -70,9 +85,13 @@ const origin = (Astro.site ?? Astro.url).origin;
               <div class="photo-slot aspect-[4/3] border-0 border-b">[PHOTO: {p.name}]</div>
               <div class="p-5">
                 <h3 class="text-xl">{p.name}</h3>
-                <p class="mt-1 text-sm">
-                  {p.role}, looks after {p.area}
-                </p>
+                <p class="mt-1 text-sm">Partner, looks after {p.area}</p>
+                {p.bio.map((line) => <p class="mt-3">{line}</p>)}
+                {p.linkedin && (
+                  <p class="mt-3 text-sm">
+                    <a href={p.linkedin} class="text-ink underline" target="_blank" rel="noopener">{p.name} on LinkedIn</a>
+                  </p>
+                )}
               </div>
             </li>
           ))
@@ -83,7 +102,7 @@ const origin = (Astro.site ?? Astro.url).origin;
     <section class="mt-16 flex flex-wrap items-center justify-between gap-4 border border-line bg-white p-7" aria-labelledby="talk-heading">
       <div>
         <h2 id="talk-heading" class="text-2xl">Talk to us</h2>
-        <p class="mt-1">WhatsApp or email us. {site.hours}.</p>
+        <p class="mt-1">Call or WhatsApp {site.phone}, or email us. {site.hours}.</p>
       </div>
       <div class="flex flex-wrap gap-2">
         <a class="btn btn-wa" href={whatsappLink(generalMessage)} target="_blank" rel="noopener">WhatsApp us</a>

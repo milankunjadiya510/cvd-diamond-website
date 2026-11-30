@@ -6,9 +6,9 @@ import sitemap from '@astrojs/sitemap';
 // Pages kept out of the sitemap (they carry "noindex").
 const NOINDEX = [
   '/shortlist/',
-  '/jewellery/',
+  '/jewelry/',
   '/custom-design/',
-  '/for-jewellers/',
+  '/for-jewelers/',
   '/learn/',
   '/contact/',
   '/international-orders/',

@@ -17,7 +17,7 @@ const suffix = page > 1 ? ` (page ${page})` : '';
 const faqs = [
   [
     'What is a CVD laboratory-grown diamond?',
-    'A CVD laboratory-grown diamond is grown from carbon in a chamber by chemical vapour deposition (CVD). It has the same crystal structure and hardness as a natural diamond. Every stone here is laboratory-grown, and its certificate says so.',
+    'A CVD laboratory-grown diamond is grown from carbon in a chamber by chemical vapor deposition (CVD). It has the same crystal structure and hardness as a natural diamond. Every stone here is laboratory-grown, and its certificate says so.',
   ],
   [
     'How do I check a certificate?',
@@ -29,11 +29,11 @@ const faqs = [
   ],
   [
     'How do I order and pay?',
-    `Send us an enquiry. We confirm the stone and the order details with you on WhatsApp and email. Once you confirm, you pay in full by ${orList(site.paymentMethods)}, and we ship.`,
+    `Send us an inquiry. We confirm the stone and the order details with you on WhatsApp and email. Once you confirm, you pay in full by ${orList(site.paymentMethods)}, and we ship.`,
   ],
   [
-    'Do you sell to jewellers?',
-    'Yes. Switch to the table view, tick the stones you want, and tick “I’m a jeweller” to ask for trade prices in one message.',
+    'Do you sell to jewelers?',
+    'Yes. Switch to the table view, check the stones you want, and check “I’m a jeweler” to ask for trade prices in one message.',
   ],
 ];
 const faqJsonLd = {
@@ -45,7 +45,7 @@ const faqJsonLd = {
 
 <Base
   title={`Laboratory-grown diamonds (CVD), IGI certified${suffix}`}
-  description="Search certified loose laboratory-grown diamonds (CVD), cut and polished in our Surat workshop. Filter by shape, carat, colour, clarity and price, then enquire on WhatsApp or email."
+  description="Search certified loose laboratory-grown diamonds (CVD), cut and polished in our Surat workshop. Filter by shape, carat, color, clarity and price, then inquire on WhatsApp or email."
   jsonLd={[breadcrumbJsonLd([['Home', '/'], ['Laboratory-grown diamonds', '/laboratory-grown-diamonds/']], origin), faqJsonLd]}
 >
   <section class="wrap pt-6">
@@ -72,7 +72,7 @@ const faqJsonLd = {
       <h2 class="text-2xl">Can't find the stone you need?</h2>
       <p class="mt-3 text-muted">Tell us the shape, size and grades. We'll check our stock and our rough.</p>
       <div class="mt-4 flex flex-wrap gap-2">
-        <a class="btn btn-wa" href={whatsappLink('Hello, I am looking for a laboratory-grown diamond: shape ___, carat ___, colour ___, clarity ___.')} target="_blank" rel="noopener">WhatsApp us</a>
+        <a class="btn btn-wa" href={whatsappLink('Hello, I am looking for a laboratory-grown diamond: shape ___, carat ___, color ___, clarity ___.')} target="_blank" rel="noopener">WhatsApp us</a>
         <a class="btn" href="/contact/">Other ways to reach us</a>
       </div>
     </div>

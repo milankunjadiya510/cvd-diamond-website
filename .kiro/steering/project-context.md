@@ -21,12 +21,16 @@ inclusion: always
 - `npm run build` runs `scripts/check-wording.mjs`, which fails the build on banned terms. Keep it passing.
 
 ## Writing style
-- British spelling ("jewellery", "colour"), plain English, short sentences. Readers include non-native English speakers.
+- American English across the whole site (decided 30 November 2026): "jewelry", "jeweler", "color", "center", "gray", "inquire" and "inquiry", "check" a box (not "tick"), and 12-hour times ("10 a.m. to 7 p.m."). The site uses `lang="en-US"`. Prices still show "US$", so they can't be mistaken for A$ or HK$.
+- `scripts/check-wording.mjs` also fails the build on British spellings. Staff in India often type British spellings ("jewellery", "colour"), so this matters for content added in Payload too.
+- Plain English and short sentences. Readers include non-native English speakers.
 - Placeholders go in [square brackets] until the business confirms them.
+- Internal code names (`COLOURS`, `stone.colour`, `enquiry.ts`) keep their old spelling. Visitors never see them.
 
 ## Brand: Seedlight Atelier (decided 30 November 2026)
 - Name "Seedlight Atelier", descriptor "Laboratory-grown diamonds", tagline "From seed to light." (all in `src/config/site.ts`). Wherever the name appears, "laboratory-grown diamonds" appears with it.
-- Story: the partners' families have run a diamond cutting and polishing business in Surat for 40 years. Never suggest 40 years of laboratory-grown diamonds. Partners: Milan Kunjadiya and Ashvin Vavadiya.
+- Story: the partners' families have run a diamond cutting and polishing business in Surat for 40 years. Never suggest 40 years of laboratory-grown diamonds. Partners: Milan Kunjadiya (finance and accounting; in the family business since 10th grade, managing finance and accounting on his own for four years, now full-time) and Ashvin Vavadiya ([AREA]).
+- Contact: WhatsApp and phone +91 87581 50553, email milankunjadiya4301@gmail.com (both in `site.ts`).
 - Logo: a diamond mark cut into four facets (top-right Seed Gold, the rest Ink, a gold seed dot in the centre), then "SEEDLIGHT", "ATELIER" in gold and the descriptor. Files: `brand/logo/` (SVG, text as paths), drawn by `npm run brand-assets` from `scripts/brand-assets.mjs`. Don't edit the SVGs by hand.
 - In the site, use `src/components/Logo.astro`: horizontal on light backgrounds, reversed on dark ones (gold becomes Light Gold). The descriptor always stays in the lockup. Clear space: one facet's height (48% of the logo height). Minimum size: mark 16 px, lockup 120 px wide. Never recolour, stretch or add shadows.
 - Colours: Ink #0E1116 (logo, headings, buttons), Ivory #F6F3EC (background), Seed Gold #A57A2F (accents), Light Gold #D9B877 (gold on dark), Slate #5B616B (body text). White and tints mixed from these are fine. Seed Gold is only 3.5:1 on Ivory, so use it for the logo, large text and lines, never for small text or links.
@@ -41,6 +45,6 @@ inclusion: always
 - Hosting plan: Cloudflare for the site, and a small server in India for the Payload admin.
 
 ## Open decisions (see website-brief.md)
-- D18: trade prices on request, or behind a jeweller login.
+- D18: trade prices on request, or behind a jeweler login.
 - D19: offer "cut to order" from rough, like VRAI's "Cut for You".
-- Still needed: a sample of the real stock list (Excel), the real WhatsApp number, email, company details, and exchange, buyback and return terms.
+- Still needed: a sample of the real stock list (Excel), business hours and reply time, company details, and exchange, buyback and return terms.

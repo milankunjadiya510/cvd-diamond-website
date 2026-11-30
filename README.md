@@ -60,4 +60,4 @@ Don't open the `dist` folder through XAMPP (http://localhost/...). The site's li
 - **Milestone 3:** jewellery pages, "For jewellers", guides, policy pages, home page polish.
 - **Milestone 4:** domain, hosting, Google Search Console and Analytics, launch.
 
-Placeholders shown in [brackets] are listed in `website/web/src/config/site.ts`. They include the WhatsApp number, email, company details, reply time and exchange terms. The site shows a "preview with sample stock" banner, and asks search engines not to index it, until `PUBLIC_PREVIEW=false` is set at launch.
+Placeholders shown in [brackets] are listed in `website/web/src/config/site.ts`. They include the company details, business hours, reply time and exchange terms. The site text is in American English, and the build fails on British spellings such as "jewellery" or "colour". The site shows a "preview with sample stock" banner, and asks search engines not to index it, until `PUBLIC_PREVIEW=false` is set at launch.

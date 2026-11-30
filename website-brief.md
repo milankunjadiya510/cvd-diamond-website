@@ -29,7 +29,9 @@ Not on the site: natural diamonds, other gemstones, and plain gold or silver jew
 - You ship worldwide by courier, using the service the customer prefers.
 - The site will be built custom: Astro for the website and Payload CMS for the admin.
 - Your families have run a diamond cutting and polishing business in Surat for 40 years, with your own polishing unit. Until now you sold only in the local Surat market. The new generation is taking the business worldwide. (The 40 years are cutting and polishing. The site never suggests 40 years of laboratory-grown diamonds.)
-- Partners: Milan Kunjadiya and Ashvin Vavadiya. Still to confirm: the area each partner looks after, the year the business was founded, which stones your families have cut over the 40 years, and photos of the partners and the workshop.
+- Partners: Milan Kunjadiya and Ashvin Vavadiya. Milan has worked in the family business since 10th grade, has managed its finance and accounting on his own for the past four years, and is now moving into the business full-time. Still to confirm: Ashvin's area, the year the business was founded, which stones your families have cut over the 40 years, Milan's education and earlier work, and photos of the partners and the workshop.
+- Contact for enquiries: WhatsApp and phone +91 87581 50553, email milankunjadiya4301@gmail.com.
+- The website uses American English throughout ("jewelry", "color", "inquiry").
 
 ### Brand (decided 30 November 2026)
 
@@ -44,7 +46,7 @@ Not on the site: natural diamonds, other gemstones, and plain gold or silver jew
 
 ### Assumptions (please correct any that are wrong)
 
-- The site is in English at launch, with Italian and Japanese versions later.
+- The site is in American English at launch, with Italian and Japanese versions later.
 - Visitors can switch the displayed prices to ₹, £, A$, €, ¥, AED, or HK$. These are approximate conversions at the day's rate, and the final price is in your quote.
 - Jewellery is also priced in US$. Indian buyers see the ₹ amount, and their GST invoice is in ₹.
 
@@ -263,14 +265,14 @@ Each country has its own rules, so confirm these with your export agent, CA, or 
 
 - [x] Business name and logo: Seedlight Atelier (brand guide, 30 November 2026)
 - [ ] Domain name, if you already own one. Since you sell worldwide, a .com address is better than .in, which tells search engines the site is mainly for India.
-- [ ] Business details: legal name, GST number, address, phone, email, WhatsApp number, grievance officer name and contact
+- [ ] Business details: legal name, GST number, address, grievance officer name and contact (phone, email and WhatsApp number received)
 - [ ] Product list in Excel: diamonds with certificate numbers, and jewellery with metal, weights, diamond details, and price. To start, 10 rows of your current stock list are enough (you can remove the prices).
 - [ ] Your export setup: the courier you use for international parcels, the countries you already ship to, and how you handle import duties
 - [ ] Photos and videos: white-background product photos, 360° diamond videos, and photos of jewellery being worn
 - [ ] Certificate PDFs or report numbers
 - [ ] Your policies: returns, exchange, buyback, warranty, shipping
 - [ ] Your story for the About page: received. Still needed: each partner's area, the founding year, which stones your families have cut, and photos of the partners and the workshop
-- [ ] The WhatsApp number and email address that will receive enquiries, your business hours, and who will answer
+- [ ] Your business hours, reply time, and who will answer (WhatsApp number and email received)
 - [ ] Not needed at launch: a payment gateway account (for example Razorpay, PayU, or Cashfree), which we'll need when online payment is added
 - [ ] A shipping partner for valuables (for example Sequel or BVC). I can help you compare.
 - [ ] Two or three websites you like, and what you like about each

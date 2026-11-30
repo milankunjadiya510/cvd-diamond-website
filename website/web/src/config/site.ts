@@ -15,9 +15,12 @@ export const site = {
   gstin: '[GSTIN]',
   iec: '[IEC number]',
   // WhatsApp number in full international format, digits only (no +, spaces or dashes).
-  whatsapp: '910000000000',
-  email: 'enquiries@example.com',
-  hours: 'Monday to Saturday, 10:00 to 19:00 Indian time (IST)',
+  whatsapp: '918758150553',
+  /** The same number, for calls. Shown as written here; links use the WhatsApp digits above. */
+  phone: '+91 87581 50553',
+  email: 'milankunjadiya4301@gmail.com',
+  /** The days and times are not confirmed yet. */
+  hours: '[Monday through Saturday, 10 a.m. to 7 p.m.] India time (IST)',
   replyTime: '[reply time]',
   /** Accepted after the order details are confirmed with the customer on WhatsApp and email. */
   paymentMethods: ['PayPal', 'Razorpay', 'bank transfer'],
@@ -36,6 +39,8 @@ export interface Currency {
 }
 
 // Prices are set in US$. Other currencies are approximate conversions for display only.
+// The site text is American English, but prices use the en-GB format on purpose: it writes
+// "US$1,250" rather than "$1,250", so buyers in Australia and Hong Kong can't mistake the currency.
 export const currencies: Currency[] = [
   { code: 'USD', label: 'US$ US dollar', locale: 'en-GB', rate: 1 },
   { code: 'INR', label: '₹ Indian rupee', locale: 'en-IN', rate: 89 },
@@ -49,9 +54,9 @@ export const currencies: Currency[] = [
 
 export const nav = [
   { href: '/laboratory-grown-diamonds/', label: 'Laboratory-grown diamonds' },
-  { href: '/jewellery/', label: 'Jewellery' },
+  { href: '/jewelry/', label: 'Jewelry' },
   { href: '/custom-design/', label: 'Custom design' },
-  { href: '/for-jewellers/', label: 'For jewellers' },
+  { href: '/for-jewelers/', label: 'For jewelers' },
   { href: '/learn/', label: 'Learn' },
   { href: '/about/', label: 'About' },
 ] as const;

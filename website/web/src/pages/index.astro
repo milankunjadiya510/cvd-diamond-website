@@ -18,13 +18,14 @@ const organization = {
   url: origin,
   logo: new URL('/logo-512.png', origin).href,
   email: site.email,
+  telephone: `+${site.whatsapp}`,
   address: { '@type': 'PostalAddress', addressLocality: 'Surat', addressRegion: 'Gujarat', addressCountry: 'IN' },
 };
 ---
 
 <Base
   title={`${site.brand}: laboratory-grown diamonds (CVD), cut in Surat`}
-  description="Certified laboratory-grown diamonds (CVD), cut and polished in our own unit in Surat, and custom gold and silver jewellery. For private buyers and jewellers worldwide."
+  description="Certified laboratory-grown diamonds (CVD), cut and polished in our own unit in Surat, and custom gold and silver jewelry. For private buyers and jewelers worldwide."
   jsonLd={[organization]}
 >
   <section class="bg-white">
@@ -34,13 +35,13 @@ const organization = {
         <h1 class="mt-5 text-xl sm:text-2xl">Laboratory-grown diamonds, cut and polished in Surat.</h1>
         <p class="mt-4 max-w-xl text-lg">
           We buy CVD rough, then cut and polish every stone in our own unit. Certified loose stones and custom gold and silver
-          jewellery, for private buyers and jewellers worldwide.
+          jewelry, for private buyers and jewelers worldwide.
         </p>
         <div class="mt-7 flex flex-wrap gap-3">
           <a class="btn btn-primary" href="/laboratory-grown-diamonds/">Search {stones.length} laboratory-grown diamonds</a>
-          <a class="btn" href="/custom-design/">Custom jewellery</a>
+          <a class="btn" href="/custom-design/">Custom jewelry</a>
         </div>
-        <p class="mt-4 text-sm"><a href="/for-jewellers/"><strong>Jeweller or trader?</strong> See our trade supply</a></p>
+        <p class="mt-4 text-sm"><a href="/for-jewelers/"><strong>Jeweler or trader?</strong> See our trade supply</a></p>
       </div>
       <div class="photo-slot aspect-[4/3]">
         <div>
@@ -101,17 +102,17 @@ const organization = {
   <section class="wrap grid gap-4 py-4 md:grid-cols-2">
     <div class="border border-line bg-white p-7">
       <p class="eyebrow">For private buyers</p>
-      <h2 class="mt-2 text-2xl">Engagement rings and custom jewellery</h2>
+      <h2 class="mt-2 text-2xl">Engagement rings and custom jewelry</h2>
       <p class="mt-2">Choose a laboratory-grown diamond from our stock, then a gold or silver setting, or send us your own design.</p>
       <a class="btn mt-5" href="/custom-design/">Start a custom design</a>
     </div>
     <div class="border border-line bg-white p-7">
-      <p class="eyebrow">For jewellers and traders</p>
+      <p class="eyebrow">For jewelers and traders</p>
       <h2 class="mt-2 text-2xl">Wholesale stones, direct from the cutter</h2>
-      <p class="mt-2">Certified stones from our own stock, a table view for comparing many stones, and jewellery made to your design.</p>
+      <p class="mt-2">Certified stones from our own stock, a table view for comparing many stones, and jewelry made to your design.</p>
       <div class="mt-5 flex flex-wrap gap-2">
         <a class="btn" href="/laboratory-grown-diamonds/?view=table">Open the stock table</a>
-        <a class="btn btn-wa" href={whatsappLink('Hello, I am a jeweller. Please send me your current stock list.')} target="_blank" rel="noopener">Request stock list</a>
+        <a class="btn btn-wa" href={whatsappLink('Hello, I am a jeweler. Please send me your current stock list.')} target="_blank" rel="noopener">Request stock list</a>
       </div>
     </div>
   </section>

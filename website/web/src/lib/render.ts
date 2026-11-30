@@ -53,11 +53,11 @@ export function cardHtml(s: Stone, origin: string): string {
     </div>
     <p class="stone-kind">Laboratory-grown diamond (CVD)</p>
     <p class="stone-price">${priceHtml(s.priceUsd)}${perCt === null ? '' : ` <span class="per-ct">${priceHtml(perCt)}/ct</span>`}</p>
-    <dl class="stone-grades"><div><dt>Colour</dt><dd>${esc(s.colour)}</dd></div><div><dt>Clarity</dt><dd>${esc(s.clarity)}</dd></div>${third}</dl>
+    <dl class="stone-grades"><div><dt>Color</dt><dd>${esc(s.colour)}</dd></div><div><dt>Clarity</dt><dd>${esc(s.clarity)}</dd></div>${third}</dl>
     <p class="stone-meta">${esc(s.lab)} certified · ${esc(treatmentShort(s.treatment))} · ${esc(s.id)}</p>
     <div class="stone-actions">
-      <a class="btn btn-sm btn-wa" href="${esc(whatsappLink(stoneMessage(s, origin + path)))}" target="_blank" rel="noopener">Enquire</a>
-      <a class="btn btn-sm" href="/custom-design/?stone=${encodeURIComponent(s.id)}">Set in jewellery</a>
+      <a class="btn btn-sm btn-wa" href="${esc(whatsappLink(stoneMessage(s, origin + path)))}" target="_blank" rel="noopener">Inquire</a>
+      <a class="btn btn-sm" href="/custom-design/?stone=${encodeURIComponent(s.id)}">Set in jewelry</a>
     </div>
   </div>
 </article>`;
@@ -65,7 +65,7 @@ export function cardHtml(s: Stone, origin: string): string {
 
 export const TABLE_HEAD = `<tr>
   <th scope="col"><span class="sr-only">Select</span><input type="checkbox" class="js-select-all" aria-label="Select all stones on this page"></th>
-  <th scope="col">Stock no.</th><th scope="col">Shape</th><th scope="col">Carat</th><th scope="col">Colour</th>
+  <th scope="col">Stock no.</th><th scope="col">Shape</th><th scope="col">Carat</th><th scope="col">Color</th>
   <th scope="col">Clarity</th><th scope="col">Cut</th><th scope="col">Pol.</th><th scope="col">Sym.</th>
   <th scope="col">Fluor.</th><th scope="col">Measurements (mm)</th><th scope="col">L/W</th><th scope="col">Lab</th>
   <th scope="col">Report no.</th><th scope="col">Treatment</th><th scope="col" class="num">Per ct</th><th scope="col" class="num">Total</th>
@@ -89,7 +89,7 @@ export function rowHtml(s: Stone, selected: boolean): string {
 /** Spreadsheet (CSV) of stones, for jewellers who download the list. */
 export function stonesCsv(stones: Stone[], origin: string): string {
   const head = [
-    'Stock no.', 'Shape', 'Carat', 'Colour', 'Clarity', 'Cut', 'Polish', 'Symmetry', 'Fluorescence',
+    'Stock no.', 'Shape', 'Carat', 'Color', 'Clarity', 'Cut', 'Polish', 'Symmetry', 'Fluorescence',
     'Length mm', 'Width mm', 'Depth mm', 'L/W', 'Table %', 'Depth %', 'Lab', 'Report no.', 'Growth',
     'Treatment', 'Price US$', 'Price per carat US$', 'Status', 'Page',
   ];

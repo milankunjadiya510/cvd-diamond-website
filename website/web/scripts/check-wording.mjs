@@ -1,5 +1,6 @@
 // Checks the built pages for wording that India's BIS standard IS 19469:2025 disallows
-// for laboratory-grown diamonds. Runs after every build; the build fails if it finds any.
+// for laboratory-grown diamonds, and for British spellings (the site uses American English).
+// Runs after every build; the build fails if it finds any.
 // Usage: node scripts/check-wording.mjs [folder]   (default: dist)
 import { readdirSync, readFileSync, statSync } from 'node:fs';
 import { join, relative } from 'node:path';
@@ -21,6 +22,22 @@ const BANNED = [
 ];
 // Allowed in comparisons, but worth a human look.
 const REVIEW = [/\bnatural\b/i, /\bpure\b/i, /\bsustainab/i];
+// The site uses American English. These British spellings fail the build too.
+const BRITISH = [
+  [/\bjewell(?:ery|er|ers|ed)\b/i, 'jewelry, jeweler'],
+  [/\bcolour/i, 'color'],
+  [/\bcentre/i, 'center'],
+  [/\bgrey\b/i, 'gray'],
+  [/\benquir/i, 'inquire, inquiry'],
+  [/\bvapour\b/i, 'vapor'],
+  [/\bfavourite/i, 'favorite'],
+  [/\bcatalogue/i, 'catalog'],
+  [/\blicence\b/i, 'license'],
+  [/\b(?:organis|customis|personalis|recognis|realis|minimis|prioritis|apologis)(?:e|es|ed|ing|ation)\b/i, 'spell it with -ize'],
+  [/\b(?:cancell|travell|label{2}|model{2})(?:ed|ing)\b/i, 'one l: canceled, traveled, labeled'],
+  [/\bbehaviour|\bhonour|\bmetre\b|\bprogramme\b|\bwhilst\b|\bjudgement\b|\bfulfilment\b/i, 'American spelling'],
+  [/\btick(?:s|ed)?\b/i, 'say "check" for boxes'],
+];
 
 const files = [];
 const walk = (dir) => {
@@ -52,6 +69,13 @@ for (const file of files) {
     if (match) {
       problems++;
       console.error(`✗ ${relative(root, file)}: "${match[0]}" (${why})`);
+    }
+  }
+  for (const [pattern, fix] of BRITISH) {
+    const match = text.match(pattern);
+    if (match) {
+      problems++;
+      console.error(`✗ ${relative(root, file)}: "${match[0]}" (American English: ${fix})`);
     }
   }
   for (const pattern of REVIEW) {
