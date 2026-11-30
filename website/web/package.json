@@ -12,6 +12,7 @@
     "check": "astro check",
     "check:wording": "node scripts/check-wording.mjs",
     "sample-data": "node scripts/generate-sample-stones.mjs",
+    "sample-jewelry": "node scripts/generate-sample-jewelry.mjs",
     "brand-assets": "node scripts/brand-assets.mjs"
   },
   "dependencies": {

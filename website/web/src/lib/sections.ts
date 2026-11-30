@@ -2,7 +2,6 @@ import { site } from '../config/site';
 
 /** Placeholder pages until Milestone 3: [title, introduction]. */
 export const SECTIONS = {
-  jewelry: ['Jewelry', 'Gold and silver jewelry set with laboratory-grown diamonds.'],
   'custom-design': ['Custom design', 'Send us your idea, sketch or CAD file, and choose a diamond from our stock.'],
   'for-jewelers': [
     'For jewelers',

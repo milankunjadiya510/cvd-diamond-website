@@ -39,6 +39,7 @@ inclusion: always
 ## Tech
 - Website: Astro 7 and Tailwind CSS 4, in `website/web/`. It is a static build, with small client scripts in `src/scripts/`.
 - Stock data: `src/lib/stones.ts` `getStones()` currently reads `src/data/stones.sample.json` (sample data). Milestone 2 replaces it with Payload CMS (open source, PostgreSQL) and an Excel/CSV import.
+- Jewelry: `src/lib/jewelry.ts` `getJewelry()` reads `src/data/jewelry.sample.json`: 30 SAMPLE designs of our own (19 gold, 11 silver), made by `npm run sample-jewelry`. Weights and prices are examples until the business sends its real designs. Never copy competitors' products, photos or prices onto the site.
 - Shared logic lives in `src/lib/`: filters, the HTML renderers used by both the server and the browser, enquiry links (wa.me and mailto) and currency formatting.
 - SEO: one H1 per page; unique titles and descriptions; Product (product snippet, not merchant listing) and BreadcrumbList structured data; trailing slashes; and noindex plus `Disallow: /` while `site.preview` is true.
 - Performance budget: little JavaScript, one self-hosted font (Jost), and video that loads only when tapped. The target is a mobile Lighthouse score of 90 or more.

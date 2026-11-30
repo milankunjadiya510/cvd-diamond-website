@@ -40,6 +40,7 @@ Other commands (run them inside `website\web`):
 | `npm run preview` | Shows the built site at http://localhost:4321 |
 | `npm run check` | Checks the code for errors |
 | `npm run sample-data` | Regenerates the sample stock in `src\data\stones.sample.json` |
+| `npm run sample-jewelry` | Regenerates the 30 sample jewelry designs in `src\data\jewelry.sample.json` |
 | `npm run brand-assets` | Redraws the logo files, favicon, app icon, share image and profile picture |
 
 The site downloads its font (Jost) the first time you run `npm run dev` or `npm run build`, so it needs an internet connection then.
@@ -58,6 +59,7 @@ Don't open the `dist` folder through XAMPP (http://localhost/...). The site's li
   - wording check against BIS IS 19469:2025
 - **Milestone 2 (next):** Payload CMS admin with Excel upload for the real stock list.
 - **Milestone 3:** jewellery pages, "For jewellers", guides, policy pages, home page polish.
+  - Started: the jewelry listing (`/jewelry/`) and one page per design, with 30 sample designs in gold and silver. Their weights and prices are examples.
 - **Milestone 4:** domain, hosting, Google Search Console and Analytics, launch.
 
 Placeholders shown in [brackets] are listed in `website/web/src/config/site.ts`. They include the company details, business hours, reply time and exchange terms. The site text is in American English, and the build fails on British spellings such as "jewellery" or "colour". The site shows a "preview with sample stock" banner, and asks search engines not to index it, until `PUBLIC_PREVIEW=false` is set at launch.

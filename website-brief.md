@@ -328,7 +328,7 @@ Most important first:
 
 1. **Milestone 1 (done, with sample data):** the diamond search and stone pages, so you can review a working version. Screenshots are in `screenshots/build/`.
 2. **Milestone 2:** the Payload admin, with Excel upload for your stock list.
-3. **Milestone 3:** jewellery pages, home page, "For jewellers", guides, and policy pages.
+3. **Milestone 3:** jewellery pages, home page, "For jewellers", guides, and policy pages. The jewelry listing and product pages are built, with 30 sample designs (19 gold, 11 silver) until you send your real designs, prices and photos.
 4. **Milestone 4:** domain, hosting, Google Search Console and Analytics, then launch.
 
 To keep going, I need:
