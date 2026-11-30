@@ -9,7 +9,6 @@ export const SECTIONS = {
     'Wholesale laboratory-grown diamonds and jewellery manufacturing, direct from our Surat cutting unit.',
   ],
   learn: ['Learn', 'Guides to CVD laboratory-grown diamonds, certificates, grading and prices.'],
-  about: ['About us', 'How we cut and polish CVD rough in our Surat workshop.'],
   contact: ['Contact', `WhatsApp, email and our Surat office. ${site.hours}.`],
   'international-orders': [
     'International orders',

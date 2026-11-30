@@ -1,8 +1,8 @@
 # Website brief: laboratory-grown (CVD) diamonds and jewellery
 
-- Status: Draft 5 (platform approved; build started)
+- Status: Draft 6 (platform approved; brand decided; build started)
 - Date: 30 November 2026
-- Business name: to be confirmed
+- Brand: Seedlight Atelier (decided 30 November 2026; see "Brand" below). Legal company name: to be confirmed
 
 ## 1. What we are building
 
@@ -28,6 +28,19 @@ Not on the site: natural diamonds, other gemstones, and plain gold or silver jew
 - Before any payment, your team confirms the order details with the customer on WhatsApp and email. Once the customer confirms, they pay in full, in advance, by PayPal, Razorpay, or direct bank transfer.
 - You ship worldwide by courier, using the service the customer prefers.
 - The site will be built custom: Astro for the website and Payload CMS for the admin.
+- Your families have run a diamond cutting and polishing business in Surat for 40 years, with your own polishing unit. Until now you sold only in the local Surat market. The new generation is taking the business worldwide. (The 40 years are cutting and polishing. The site never suggests 40 years of laboratory-grown diamonds.)
+- Partners: Milan Kunjadiya and Ashvin Vavadiya. Still to confirm: the area each partner looks after, the year the business was founded, which stones your families have cut over the 40 years, and photos of the partners and the workshop.
+
+### Brand (decided 30 November 2026)
+
+| Part | Decision |
+|---|---|
+| Name | Seedlight Atelier |
+| Descriptor | "Laboratory-grown diamonds". It appears wherever the name appears, and is part of the logo |
+| Tagline | "From seed to light." |
+| Logo | A diamond mark cut into four facets: the top-right facet is Seed Gold, the other three are Ink, with a gold seed dot in the centre. Then "SEEDLIGHT", "ATELIER" in gold, and the descriptor. Horizontal on light backgrounds, reversed on dark ones. Files in `brand/logo/` |
+| Colours | Ink #0E1116, Ivory #F6F3EC, Seed Gold #A57A2F, Light Gold #D9B877, Slate #5B616B |
+| Typeface | Jost: Light (300) for the name and headings, Regular (400) for body text. Self-hosted, no other fonts |
 
 ### Assumptions (please correct any that are wrong)
 
@@ -248,7 +261,7 @@ Each country has its own rules, so confirm these with your export agent, CA, or 
 
 ## 9. What we need from you
 
-- [ ] Business name and logo (or tell me if you need a logo designed)
+- [x] Business name and logo: Seedlight Atelier (brand guide, 30 November 2026)
 - [ ] Domain name, if you already own one. Since you sell worldwide, a .com address is better than .in, which tells search engines the site is mainly for India.
 - [ ] Business details: legal name, GST number, address, phone, email, WhatsApp number, grievance officer name and contact
 - [ ] Product list in Excel: diamonds with certificate numbers, and jewellery with metal, weights, diamond details, and price. To start, 10 rows of your current stock list are enough (you can remove the prices).
@@ -256,7 +269,7 @@ Each country has its own rules, so confirm these with your export agent, CA, or 
 - [ ] Photos and videos: white-background product photos, 360° diamond videos, and photos of jewellery being worn
 - [ ] Certificate PDFs or report numbers
 - [ ] Your policies: returns, exchange, buyback, warranty, shipping
-- [ ] Your story for the About page, and photos of your workshop or factory, if you have them
+- [ ] Your story for the About page: received. Still needed: each partner's area, the founding year, which stones your families have cut, and photos of the partners and the workshop
 - [ ] The WhatsApp number and email address that will receive enquiries, your business hours, and who will answer
 - [ ] Not needed at launch: a payment gateway account (for example Razorpay, PayU, or Cashfree), which we'll need when online payment is added
 - [ ] A shipping partner for valuables (for example Sequel or BVC). I can help you compare.

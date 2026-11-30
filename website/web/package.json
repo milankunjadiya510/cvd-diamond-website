@@ -11,7 +11,8 @@
     "preview": "astro preview",
     "check": "astro check",
     "check:wording": "node scripts/check-wording.mjs",
-    "sample-data": "node scripts/generate-sample-stones.mjs"
+    "sample-data": "node scripts/generate-sample-stones.mjs",
+    "brand-assets": "node scripts/brand-assets.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.6",
@@ -21,6 +22,7 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
+    "sharp": "^0.35.6",
     "typescript": "^6.0.3"
   },
   "private": true

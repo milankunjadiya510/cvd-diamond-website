@@ -10,6 +10,7 @@ Website project for a Surat business that cuts CVD rough into laboratory-grown d
 | `competitor-research.md` | Analysis of the top 5 Indian competitors and the platform recommendation |
 | `page-layouts.md` | Notes on the page layouts, and what we take from VRAI's diamond listing |
 | `wireframes/` | Grey layout drawings as HTML files. Open any `.html` file in a browser |
+| `brand/` | Seedlight Atelier logo files (`logo/`, SVG) and exports such as the 1080 px profile picture (`exports/`). Redraw them with `npm run brand-assets` |
 | `screenshots/` | Competitor screenshots, VRAI reference, wireframe pictures, and screenshots of the working build |
 | `website/web/` | The website code (Astro). Milestone 1: diamond search, stone pages, shortlist, with sample stock |
 | `.kiro/steering/` | Project rules that Kiro reads automatically in every session |
@@ -39,6 +40,9 @@ Other commands (run them inside `website\web`):
 | `npm run preview` | Shows the built site at http://localhost:4321 |
 | `npm run check` | Checks the code for errors |
 | `npm run sample-data` | Regenerates the sample stock in `src\data\stones.sample.json` |
+| `npm run brand-assets` | Redraws the logo files, favicon, app icon, share image and profile picture |
+
+The site downloads its font (Jost) the first time you run `npm run dev` or `npm run build`, so it needs an internet connection then.
 
 Don't open the `dist` folder through XAMPP (http://localhost/...). The site's links expect to sit at the top of a domain, so pages break inside a sub-folder. Use `npm run preview` instead.
 

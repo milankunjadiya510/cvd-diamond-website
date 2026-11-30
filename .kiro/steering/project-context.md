@@ -24,12 +24,20 @@ inclusion: always
 - British spelling ("jewellery", "colour"), plain English, short sentences. Readers include non-native English speakers.
 - Placeholders go in [square brackets] until the business confirms them.
 
+## Brand: Seedlight Atelier (decided 30 November 2026)
+- Name "Seedlight Atelier", descriptor "Laboratory-grown diamonds", tagline "From seed to light." (all in `src/config/site.ts`). Wherever the name appears, "laboratory-grown diamonds" appears with it.
+- Story: the partners' families have run a diamond cutting and polishing business in Surat for 40 years. Never suggest 40 years of laboratory-grown diamonds. Partners: Milan Kunjadiya and Ashvin Vavadiya.
+- Logo: a diamond mark cut into four facets (top-right Seed Gold, the rest Ink, a gold seed dot in the centre), then "SEEDLIGHT", "ATELIER" in gold and the descriptor. Files: `brand/logo/` (SVG, text as paths), drawn by `npm run brand-assets` from `scripts/brand-assets.mjs`. Don't edit the SVGs by hand.
+- In the site, use `src/components/Logo.astro`: horizontal on light backgrounds, reversed on dark ones (gold becomes Light Gold). The descriptor always stays in the lockup. Clear space: one facet's height (48% of the logo height). Minimum size: mark 16 px, lockup 120 px wide. Never recolour, stretch or add shadows.
+- Colours: Ink #0E1116 (logo, headings, buttons), Ivory #F6F3EC (background), Seed Gold #A57A2F (accents), Light Gold #D9B877 (gold on dark), Slate #5B616B (body text). White and tints mixed from these are fine. Seed Gold is only 3.5:1 on Ivory, so use it for the logo, large text and lines, never for small text or links.
+- Type: Jost only, self-hosted with Astro's Fonts API. Light (300) with wide spacing for the name and headings, Regular (400) for body text. No other fonts or weights.
+
 ## Tech
 - Website: Astro 7 and Tailwind CSS 4, in `website/web/`. It is a static build, with small client scripts in `src/scripts/`.
 - Stock data: `src/lib/stones.ts` `getStones()` currently reads `src/data/stones.sample.json` (sample data). Milestone 2 replaces it with Payload CMS (open source, PostgreSQL) and an Excel/CSV import.
 - Shared logic lives in `src/lib/`: filters, the HTML renderers used by both the server and the browser, enquiry links (wa.me and mailto) and currency formatting.
 - SEO: one H1 per page; unique titles and descriptions; Product (product snippet, not merchant listing) and BreadcrumbList structured data; trailing slashes; and noindex plus `Disallow: /` while `site.preview` is true.
-- Performance budget: little JavaScript, no web fonts, and video that loads only when tapped. The target is a mobile Lighthouse score of 90 or more.
+- Performance budget: little JavaScript, one self-hosted font (Jost), and video that loads only when tapped. The target is a mobile Lighthouse score of 90 or more.
 - Hosting plan: Cloudflare for the site, and a small server in India for the Payload admin.
 
 ## Open decisions (see website-brief.md)

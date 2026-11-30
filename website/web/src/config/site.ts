@@ -1,7 +1,15 @@
 // Business details shown across the site.
 // Values in [brackets] are placeholders until the business confirms them.
 export const site = {
-  brand: 'YOUR BRAND',
+  brand: 'Seedlight Atelier',
+  /** Shown wherever the brand name appears (brand guide wording rule). Part of the logo lockup. */
+  descriptor: 'Laboratory-grown diamonds',
+  tagline: 'From seed to light.',
+  /**
+   * Heritage line for the home page and footer. The 40 years are the families' cutting and
+   * polishing in Surat: never suggest 40 years of laboratory-grown diamonds.
+   */
+  heritage: '40 years of cutting and polishing in Surat.',
   legalName: '[Legal company name]',
   address: '[Office address], Surat, Gujarat, India',
   gstin: '[GSTIN]',

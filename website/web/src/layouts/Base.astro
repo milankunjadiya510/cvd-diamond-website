@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import { Font } from 'astro:assets';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import { site } from '../config/site';
@@ -16,8 +17,12 @@ interface Props {
 
 const { title, description, noindex = false, jsonLd = [], bodyClass = '' } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
-const fullTitle = title.includes(site.brand) ? title : `${title} | ${site.brand}`;
+// Brand wording rule: wherever the name appears, "laboratory-grown diamonds" appears with it.
+const hasFullTerm = /laboratory-(grown|created) diamond/i.test(title);
+const brandSuffix = hasFullTerm ? site.brand : `${site.brand}, ${site.descriptor.toLowerCase()}`;
+const fullTitle = title.includes(site.brand) ? title : `${title} | ${brandSuffix}`;
 const robots = noindex || site.preview ? 'noindex, nofollow' : 'index, follow';
+const shareImage = new URL('/og-image.png', Astro.site).href;
 ---
 
 <!doctype html>
@@ -29,13 +34,22 @@ const robots = noindex || site.preview ? 'noindex, nofollow' : 'index, follow';
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
     <meta name="robots" content={robots} />
+    <Font cssVariable="--font-jost" preload />
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content={site.brand} />
+    <meta property="og:site_name" content={`${site.brand}, ${site.descriptor.toLowerCase()}`} />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
-    <meta name="theme-color" content="#ffffff" />
+    <meta property="og:image" content={shareImage} />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={`${site.brand}, ${site.descriptor.toLowerCase()}`} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <!-- Matches the top of the header (Ink) -->
+    <meta name="theme-color" content="#0E1116" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="sitemap" href="/sitemap-index.xml" />
     {jsonLd.map((data) => <script type="application/ld+json" set:html={JSON.stringify(data)} />)}
   </head>
@@ -43,7 +57,7 @@ const robots = noindex || site.preview ? 'noindex, nofollow' : 'index, follow';
     <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-50 focus:bg-white focus:p-2">Skip to content</a>
     {
       site.preview && (
-        <div class="bg-[#fff4cc] px-4 py-1.5 text-center text-xs text-[#5c4300]">
+        <div class="preview-banner">
           Preview with sample stock: stones, prices and certificate numbers are examples, not real stock.
         </div>
       )
