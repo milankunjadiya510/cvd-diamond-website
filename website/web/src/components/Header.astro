@@ -20,7 +20,13 @@ const isCurrent = (href: string) => path === href || (href !== '/' && path.start
       <nav class="absolute inset-x-0 top-full border-b border-line bg-white p-4" aria-label="Main">
         <ul class="flex flex-col gap-3">
           {nav.map((item) => <li><a class="nav-link" href={item.href}>{item.label}</a></li>)}
-          <li><a class="nav-link" href="/shortlist/">Shortlist</a></li>
+          <li><a class="nav-link" href="/shortlist/">Shortlist <span class="count-badge js-shortlist-count" hidden>0</span></a></li>
+          <li class="border-t border-line pt-3">
+            <label class="filter-label" for="currency-mobile">Show prices in</label>
+            <select id="currency-mobile" class="currency-select js-currency w-full">
+              {currencies.map((c) => <option value={c.code}>{c.label}</option>)}
+            </select>
+          </li>
         </ul>
       </nav>
     </details>
@@ -39,8 +45,8 @@ const isCurrent = (href: string) => path === href || (href !== '/' && path.start
       </ul>
     </nav>
     <div class="flex items-center gap-2">
-      <label class="sr-only" for="currency">Show prices in</label>
-      <select id="currency" class="currency-select hidden sm:block">
+      <label class="sr-only" for="currency-desktop">Show prices in</label>
+      <select id="currency-desktop" class="currency-select js-currency hidden sm:block">
         {currencies.map((c) => <option value={c.code}>{c.label}</option>)}
       </select>
       <a href="/shortlist/" class="icon-btn hidden sm:inline-flex" aria-label="Your shortlist">

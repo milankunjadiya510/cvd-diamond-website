@@ -54,7 +54,7 @@ export function cardHtml(s: Stone, origin: string): string {
     <p class="stone-kind">Laboratory-grown diamond (CVD)</p>
     <p class="stone-price">${priceHtml(s.priceUsd)}${perCt === null ? '' : ` <span class="per-ct">${priceHtml(perCt)}/ct</span>`}</p>
     <dl class="stone-grades"><div><dt>Color</dt><dd>${esc(s.colour)}</dd></div><div><dt>Clarity</dt><dd>${esc(s.clarity)}</dd></div>${third}</dl>
-    <p class="stone-meta">${esc(s.lab)} certified · ${esc(treatmentShort(s.treatment))} · ${esc(s.id)}</p>
+    <p class="stone-meta">${esc(s.lab)} certified · ${esc(treatmentShort(s.treatment, s.treatmentDetail))} · ${esc(s.id)}</p>
     <div class="stone-actions">
       <a class="btn btn-sm btn-wa" href="${esc(whatsappLink(stoneMessage(s, origin + path)))}" target="_blank" rel="noopener">Inquire</a>
       <a class="btn btn-sm" href="/custom-design/?stone=${encodeURIComponent(s.id)}">Set in jewelry</a>
@@ -81,7 +81,7 @@ export function rowHtml(s: Stone, selected: boolean): string {
   <td>${esc(finishShort(s.cut))}</td><td>${esc(finishShort(s.polish))}</td><td>${esc(finishShort(s.symmetry))}</td>
   <td>${esc(s.fluorescence)}</td><td>${esc(measurementsText(s).replace(' mm', ''))}</td><td>${s.ratio.toFixed(2)}</td>
   <td>${esc(s.lab)}</td><td><a href="${esc(verifyUrl(s))}" target="_blank" rel="noopener">${esc(s.reportNo)}</a></td>
-  <td>${esc(treatmentShort(s.treatment))}</td>
+  <td>${esc(treatmentShort(s.treatment, s.treatmentDetail))}</td>
   <td class="num">${perCt === null ? 'On request' : priceHtml(perCt)}</td><td class="num">${s.priceUsd === null ? 'On request' : priceHtml(s.priceUsd)}</td>
 </tr>`;
 }
@@ -101,7 +101,7 @@ export function stonesCsv(stones: Stone[], origin: string): string {
     [
       s.id, shapeLabel(s.shape), caratText(s.carat), s.colour, s.clarity, s.cut ?? '', s.polish, s.symmetry,
       s.fluorescence, s.lengthMm, s.widthMm, s.depthMm, s.ratio, s.tablePct, s.depthPct, s.lab, s.reportNo,
-      s.growth, treatmentShort(s.treatment), s.priceUsd ?? 'On request', pricePerCarat(s) ?? '', s.status,
+      s.growth, treatmentShort(s.treatment, s.treatmentDetail), s.priceUsd ?? 'On request', pricePerCarat(s) ?? '', s.status,
       origin + stonePath(s),
     ].map(cell).join(','),
   );

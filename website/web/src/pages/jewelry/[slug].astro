@@ -62,7 +62,7 @@ const details: Array<[string, string]> = [
   ['Total carat weight', `${caratText(item.totalCarat)} ct`],
   ['Stone quality', `${item.quality.color} color, ${item.quality.clarity} clarity`],
   ['Growth method', 'CVD (chemical vapor deposition)'],
-  ['Treatment', treatmentText(item.treatment)],
+  ['Treatment', treatmentText(item.treatment, item.treatmentDetail)],
   ['Certificate', 'IGI jewelry report [report number]'],
   ['Availability', ready ? 'Ready to ship' : 'Made to order in [making time]'],
 ];
@@ -74,11 +74,11 @@ const breakdown: Array<[string, number]> = [
   ['Making charges', price.making],
 ];
 
-const withStones =
+const seoTitle = `${item.name} | ${metalShort(item)} jewelry`;
+const description =
   item.stoneCount === 1
-    ? `with a ${caratText(item.totalCarat)} ct laboratory-grown diamond (CVD)`
-    : `with laboratory-grown diamonds (CVD), ${caratText(item.totalCarat)} ct total`;
-const description = `${item.name} in ${metalText(item)}, ${withStones}. US$${price.total.toLocaleString('en-US')} before taxes. Inquire on WhatsApp or email.`;
+    ? `${item.name} in ${metalText(item)}, set with a ${caratText(item.totalCarat)} ct laboratory-grown diamond (CVD). US$${price.total.toLocaleString('en-US')} before taxes.`
+    : `${item.name} in ${metalText(item)}, set with ${caratText(item.totalCarat)} ct of laboratory-grown diamonds (CVD). US$${price.total.toLocaleString('en-US')} before taxes.`;
 
 const productJsonLd = {
   '@context': 'https://schema.org',
@@ -108,8 +108,9 @@ const itemJson = JSON.stringify(item).replace(/</g, '\\u003c');
 ---
 
 <Base
-  title={jewelryTitle(item)}
+  title={seoTitle}
   description={description}
+  appendBrand={false}
   bodyClass="has-sticky-cta"
   jsonLd={[
     productJsonLd,

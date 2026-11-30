@@ -112,11 +112,11 @@ function init(root: HTMLElement): void {
     if (state.view === 'grid') {
       grid.innerHTML = slice.length
         ? slice.map((s) => cardHtml(s, origin)).join('')
-        : '<p class="empty">No diamonds match these filters. Remove a filter, or ask us to cut one for you.</p>';
+        : '<p class="empty">No laboratory-grown diamonds match these filters. Remove a filter, or ask us to cut one for you.</p>';
     } else {
       rows.innerHTML = slice.length
         ? slice.map((s) => rowHtml(s, selected.has(s.id))).join('')
-        : '<tr><td colspan="17" class="empty">No diamonds match these filters.</td></tr>';
+        : '<tr><td colspan="17" class="empty">No laboratory-grown diamonds match these filters.</td></tr>';
     }
     grid.hidden = state.view !== 'grid';
     tableWrap.hidden = state.view !== 'table';

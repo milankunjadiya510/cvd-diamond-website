@@ -85,6 +85,7 @@ const items = DESIGNS.map(([code, name, category, metal, colorsOrPlating, net, c
     stoneCount,
     quality: { color: quality[0], clarity: quality[1] },
     treatment,
+    treatmentDetail: treatment === 'post-growth' ? 'HPHT annealing' : null,
     certificate: 'IGI',
     availability,
     sizes,

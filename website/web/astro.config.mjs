@@ -8,7 +8,7 @@ const NOINDEX = [
   '/shortlist/',
   '/custom-design/',
   '/for-jewelers/',
-  '/learn/',
+  // Keep Contact out of the sitemap until legal details, address, hours and reply time are confirmed.
   '/contact/',
   '/international-orders/',
 ];

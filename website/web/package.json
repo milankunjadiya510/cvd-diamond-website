@@ -9,7 +9,7 @@
     "dev": "astro dev",
     "build": "astro build && node scripts/check-wording.mjs",
     "preview": "astro preview",
-    "check": "astro check",
+    "check": "astro check && node --experimental-strip-types scripts/check-contact.mjs",
     "check:wording": "node scripts/check-wording.mjs",
     "sample-data": "node scripts/generate-sample-stones.mjs",
     "sample-jewelry": "node scripts/generate-sample-jewelry.mjs",

@@ -20,6 +20,7 @@ const BANNED = [
   [/\bearth[\s-]friendly\b/i, 'not allowed for laboratory-grown diamonds'],
   [/\beco[\s-]friendly\b/i, 'avoid unless your adviser approves the claim'],
 ];
+const BARE_DIAMOND = /(?<!laboratory-grown )(?<!laboratory-grown-)(?<!laboratory-created )(?<!laboratory-created-)(?<!natural )\bdiamonds?\b/i;
 // Allowed in comparisons, but worth a human look.
 const REVIEW = [/\bnatural\b/i, /\bpure\b/i, /\bsustainab/i];
 // The site uses American English. These British spellings fail the build too.
@@ -77,6 +78,11 @@ for (const file of files) {
       problems++;
       console.error(`✗ ${relative(root, file)}: "${match[0]}" (American English: ${fix})`);
     }
+  }
+  const bareDiamond = text.match(BARE_DIAMOND);
+  if (bareDiamond) {
+    problems++;
+    console.error(`✗ ${relative(root, file)}: "${bareDiamond[0]}" (pair it with "laboratory-grown" or "laboratory-created")`);
   }
   for (const pattern of REVIEW) {
     const match = text.match(pattern);

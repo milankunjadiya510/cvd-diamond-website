@@ -1,11 +1,18 @@
 // Runs on every page: currency switcher, shortlist buttons, and drop-down panels.
 import { applyCurrency, getCurrency, setCurrency, syncShortlist, toggleShortlist } from './client';
 
-const select = document.querySelector<HTMLSelectElement>('#currency');
-if (select) {
-  select.value = getCurrency();
-  select.addEventListener('change', () => setCurrency(select.value));
-}
+const currencySelects = [...document.querySelectorAll<HTMLSelectElement>('.js-currency')];
+const syncCurrencySelects = () => {
+  const code = getCurrency();
+  currencySelects.forEach((select) => (select.value = code));
+};
+syncCurrencySelects();
+currencySelects.forEach((select) => {
+  select.addEventListener('change', () => {
+    setCurrency(select.value);
+    syncCurrencySelects();
+  });
+});
 applyCurrency(document);
 syncShortlist(document);
 

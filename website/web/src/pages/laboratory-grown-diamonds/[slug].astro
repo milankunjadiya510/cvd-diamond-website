@@ -19,6 +19,7 @@ import {
   stoneName,
   stonePath,
   stoneSlug,
+  treatmentShort,
   treatmentText,
   verifyUrl,
   type Stone,
@@ -59,12 +60,12 @@ const specs: Array<[string, string]> = [
   ['Depth', `${stone.depthPct}%`],
   ['Certificate', `${stone.lab} ${stone.reportNo}`],
   ['Growth method', 'CVD (chemical vapor deposition)'],
-  ['Treatment', treatmentText(stone.treatment)],
+  ['Treatment', treatmentText(stone.treatment, stone.treatmentDetail)],
 ];
 
-const description = `${stone.lab}-certified ${name}, ${stone.colour} color, ${stone.clarity} clarity, cut and polished in Surat. Report ${stone.reportNo}.${
-  stone.priceUsd === null ? ' Price on request.' : ` US$${stone.priceUsd.toLocaleString('en-US')}.`
-} Inquire on WhatsApp or email.`;
+const seoTitle = `${caratText(stone.carat)} ct ${shapeLabel(stone.shape).toLowerCase()} laboratory-grown diamond, ${stone.colour} ${stone.clarity} — ${stone.id}`;
+const priceDescription = stone.priceUsd === null ? 'Price on request.' : `US$${stone.priceUsd.toLocaleString('en-US')}.`;
+const description = `${seoTitle}. ${stone.lab} report ${stone.reportNo}; CVD; ${treatmentShort(stone.treatment, stone.treatmentDetail)}. ${priceDescription} Cut and polished in Surat.`;
 
 const productJsonLd: Record<string, unknown> = {
   '@context': 'https://schema.org',
@@ -89,8 +90,9 @@ const productJsonLd: Record<string, unknown> = {
 ---
 
 <Base
-  title={`${name}, ${stone.colour}, ${stone.clarity}, ${stone.lab} ${stone.reportNo}`}
+  title={seoTitle}
   description={description}
+  appendBrand={false}
   bodyClass="has-sticky-cta"
   jsonLd={[
     productJsonLd,
@@ -165,7 +167,7 @@ const productJsonLd: Record<string, unknown> = {
                   <span class="js-save-label">Add to shortlist</span>
                 </span>
                 <button type="button" class="link-btn js-copy-link" data-url={url}>Copy link</button>
-                <a class="link-btn" href={`/custom-design/?stone=${encodeURIComponent(stone.id)}`}>Set this diamond in jewelry</a>
+                <a class="link-btn" href={`/custom-design/?stone=${encodeURIComponent(stone.id)}`}>Set this laboratory-grown diamond in jewelry</a>
               </div>
               <details class="mt-4">
                 <summary class="cursor-pointer text-sm text-muted">See the message we'll receive</summary>
@@ -181,7 +183,7 @@ const productJsonLd: Record<string, unknown> = {
           <a class="btn btn-sm btn-primary mt-3" href={verifyUrl(stone)} target="_blank" rel="noopener">Verify on the {stone.lab} website</a>
           <table class="spec-table mt-3 text-sm">
             <tr><th scope="row">Growth method</th><td>CVD</td></tr>
-            <tr><th scope="row">Post-growth treatment</th><td>{stone.treatment === 'as-grown' ? 'None (as grown)' : 'Yes, disclosed on the certificate'}</td></tr>
+            <tr><th scope="row">Post-growth treatment</th><td>{stone.treatment === 'as-grown' ? 'None (report states as grown)' : stone.treatmentDetail ?? '[exact treatment to confirm]'}</td></tr>
           </table>
         </section>
 
@@ -240,8 +242,8 @@ const productJsonLd: Record<string, unknown> = {
       <div>
         <h2 class="text-2xl">Our promises</h2>
         <ul class="mt-4 space-y-2 text-sm">
-          <li><strong>Exchange:</strong> [x]% of the diamond value, for life.</li>
-          <li><strong>Buyback:</strong> [x]% of the diamond value.</li>
+          <li><strong>Exchange:</strong> [x]% of the laboratory-grown diamond value, for life.</li>
+          <li><strong>Buyback:</strong> [x]% of the laboratory-grown diamond value.</li>
           <li><strong>Returns:</strong> [x] days. Buyers in the UK and EU can cancel within 14 days.</li>
         </ul>
         <p class="mt-2 text-xs text-muted">Placeholder terms until the business confirms them.</p>

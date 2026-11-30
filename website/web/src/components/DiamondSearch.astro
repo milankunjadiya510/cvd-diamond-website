@@ -21,7 +21,7 @@ const grades = ['Excellent', 'Very good', 'Good'];
 ---
 
 <div data-search data-base={base} data-ssr-page={page}>
-  <form id="filters" class="mt-6" aria-label="Filter diamonds">
+  <form id="filters" class="mt-6" aria-label="Filter laboratory-grown diamonds">
     <div class="filter-bar">
       <div class="filter-group min-w-0 basis-full border-b border-line" role="group" aria-labelledby="shape-label">
         <span id="shape-label" class="filter-label">Shape</span>
@@ -102,7 +102,7 @@ const grades = ['Excellent', 'Very good', 'Good'];
           <fieldset class="dd-panel">
             <legend class="sr-only">Cut grade</legend>
             {['Ideal', ...grades].map((g) => <label class="chip"><input type="checkbox" name="cut" value={g} /><span>{g}</span></label>)}
-            <p class="mt-1 text-xs text-muted">Labs grade cut on round diamonds only.</p>
+            <p class="mt-1 text-xs text-muted">Labs generally grade cut on round laboratory-grown diamonds only.</p>
           </fieldset>
         </details>
       </div>
@@ -178,7 +178,7 @@ const grades = ['Excellent', 'Very good', 'Good'];
   </form>
 
   <div class="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2">
-    <p id="result-count" class="text-sm font-semibold" aria-live="polite">{total} laboratory-grown diamonds</p>
+    <h2 id="result-count" class="font-sans text-sm font-semibold tracking-normal" aria-live="polite">{total} laboratory-grown diamonds</h2>
     <div id="active-chips" class="flex flex-wrap items-center"></div>
   </div>
 

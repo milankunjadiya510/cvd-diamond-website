@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-/* Brand palette (Seedlight Atelier brand guide). Use only these five colours, plus white
+/* Brand palette (Seedlight Atelier brand guide). Use only these five colors, plus white
    and the tints below, which are mixed from them. */
 @theme {
   --color-ink: #0e1116; /* logo, headings, buttons */
@@ -14,6 +14,12 @@
   --color-paper: var(--color-ivory);
   --color-line: color-mix(in srgb, var(--color-ink) 12%, var(--color-ivory));
   --color-stone: color-mix(in srgb, var(--color-ink) 5%, var(--color-ivory));
+
+  /* The brand loads only Jost Light and Regular. Map emphasis utilities to Regular so
+     browsers never synthesize unapproved 500–700 weights. */
+  --font-weight-medium: 400;
+  --font-weight-semibold: 400;
+  --font-weight-bold: 400;
 }
 
 /* Jost is the only typeface. Astro's Fonts API self-hosts it (see astro.config.mjs) and
@@ -45,6 +51,7 @@
   strong,
   b {
     color: var(--color-ink);
+    font-weight: 400;
   }
   a {
     text-underline-offset: 3px;
@@ -261,7 +268,7 @@
   }
   .shape-btn:has(input:checked) {
     color: var(--color-ink);
-    font-weight: 600;
+    font-weight: 400;
   }
   .shape-btn:has(input:checked) svg {
     color: var(--color-ink);
@@ -470,7 +477,7 @@
   .stone-price {
     color: var(--color-ink);
     font-size: 1rem;
-    font-weight: 600;
+    font-weight: 400;
   }
   .per-ct {
     font-weight: 400;
@@ -671,7 +678,7 @@
   .scale span.is-this {
     background: var(--color-ink);
     color: var(--color-ivory);
-    font-weight: 600;
+    font-weight: 400;
   }
   .message-preview {
     background: #fff;

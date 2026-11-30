@@ -27,6 +27,7 @@
    "clarity": "VVS"
   },
   "treatment": "as-grown",
+  "treatmentDetail": null,
   "certificate": "IGI",
   "availability": "ready",
   "sizes": {
@@ -82,6 +83,7 @@
    "clarity": "VS"
   },
   "treatment": "as-grown",
+  "treatmentDetail": null,
   "certificate": "IGI",
   "availability": "made-to-order",
   "sizes": {
@@ -139,6 +141,7 @@
    "clarity": "VVS"
   },
   "treatment": "as-grown",
+  "treatmentDetail": null,
   "certificate": "IGI",
   "availability": "made-to-order",
   "sizes": {
@@ -196,6 +199,7 @@
    "clarity": "VS"
   },
   "treatment": "post-growth",
+  "treatmentDetail": "HPHT annealing",
   "certificate": "IGI",
   "availability": "made-to-order",
   "sizes": {
@@ -245,6 +249,7 @@
    "clarity": "VS–SI"
   },
   "treatment": "post-growth",
+  "treatmentDetail": "HPHT annealing",
   "certificate": "IGI",
   "availability": "ready",
   "sizes": {
@@ -296,6 +301,7 @@
    "clarity": "VS"
   },
   "treatment": "as-grown",
+  "treatmentDetail": null,
   "certificate": "IGI",
   "availability": "ready",
   "sizes": {
@@ -349,6 +355,7 @@
    "clarity": "VS"
   },
   "treatment": "post-growth",
+  "treatmentDetail": "HPHT annealing",
   "certificate": "IGI",
   "availability": "ready",
   "sizes": {
@@ -402,6 +409,7 @@
    "clarity": "VS"
   },
   "treatment": "as-grown",
+  "treatmentDetail": null,
   "certificate": "IGI",
   "availability": "made-to-order",
   "sizes": {
@@ -453,6 +461,7 @@
    "clarity": "VS"
   },
   "treatment": "post-growth",
+  "treatmentDetail": "HPHT annealing",
   "certificate": "IGI",
   "availability": "made-to-order",
   "sizes": {
@@ -506,6 +515,7 @@
    "clarity": "VS"
   },
   "treatment": "as-grown",
+  "treatmentDetail": null,
   "certificate": "IGI",
   "availability": "ready",
   "sizes": {
@@ -555,6 +565,7 @@
    "clarity": "VS"
   },
   "treatment": "post-growth",
+  "treatmentDetail": "HPHT annealing",
   "certificate": "IGI",
   "availability": "ready",
   "sizes": {
@@ -608,6 +619,7 @@
    "clarity": "VVS"
   },
   "treatment": "as-grown",
+  "treatmentDetail": null,
   "certificate": "IGI",
   "availability": "ready",
   "sizes": null,
@@ -647,6 +659,7 @@
    "clarity": "VS"
   },
   "treatment": "post-growth",
+  "treatmentDetail": "HPHT annealing",
   "certificate": "IGI",
   "availability": "ready",
   "sizes": null,
@@ -686,6 +699,7 @@
    "clarity": "VS"
   },
   "treatment": "post-growth",
+  "treatmentDetail": "HPHT annealing",
   "certificate": "IGI",
   "availability": "ready",
   "sizes": null,
@@ -727,6 +741,7 @@
    "clarity": "VS"
   },
   "treatment": "as-grown",
+  "treatmentDetail": null,
   "certificate": "IGI",
   "availability": "made-to-order",
   "sizes": null,
@@ -762,6 +777,7 @@
    "clarity": "VS–SI"
   },
   "treatment": "post-growth",
+  "treatmentDetail": "HPHT annealing",
   "certificate": "IGI",
   "availability": "ready",
   "sizes": null,
@@ -801,6 +817,7 @@
    "clarity": "VVS"
   },
   "treatment": "as-grown",
+  "treatmentDetail": null,
   "certificate": "IGI",
   "availability": "ready",
   "sizes": null,
@@ -840,6 +857,7 @@
    "clarity": "VS"
   },
   "treatment": "post-growth",
+  "treatmentDetail": "HPHT annealing",
   "certificate": "IGI",
   "availability": "ready",
   "sizes": null,
@@ -879,6 +897,7 @@
    "clarity": "VS"
   },
   "treatment": "post-growth",
+  "treatmentDetail": "HPHT annealing",
   "certificate": "IGI",
   "availability": "made-to-order",
   "sizes": {
@@ -916,6 +935,7 @@
    "clarity": "VS"
   },
   "treatment": "post-growth",
+  "treatmentDetail": "HPHT annealing",
   "certificate": "IGI",
   "availability": "ready",
   "sizes": null,
@@ -953,6 +973,7 @@
    "clarity": "VS"
   },
   "treatment": "post-growth",
+  "treatmentDetail": "HPHT annealing",
   "certificate": "IGI",
   "availability": "made-to-order",
   "sizes": {
@@ -993,6 +1014,7 @@
    "clarity": "VS"
   },
   "treatment": "post-growth",
+  "treatmentDetail": "HPHT annealing",
   "certificate": "IGI",
   "availability": "ready",
   "sizes": {
@@ -1035,6 +1057,7 @@
    "clarity": "VS"
   },
   "treatment": "post-growth",
+  "treatmentDetail": "HPHT annealing",
   "certificate": "IGI",
   "availability": "made-to-order",
   "sizes": {
@@ -1077,6 +1100,7 @@
    "clarity": "VS"
   },
   "treatment": "as-grown",
+  "treatmentDetail": null,
   "certificate": "IGI",
   "availability": "made-to-order",
   "sizes": {
@@ -1118,6 +1142,7 @@
    "clarity": "VS"
   },
   "treatment": "post-growth",
+  "treatmentDetail": "HPHT annealing",
   "certificate": "IGI",
   "availability": "ready",
   "sizes": {
@@ -1160,6 +1185,7 @@
    "clarity": "VS"
   },
   "treatment": "as-grown",
+  "treatmentDetail": null,
   "certificate": "IGI",
   "availability": "ready",
   "sizes": {
@@ -1200,6 +1226,7 @@
    "clarity": "VS–SI"
   },
   "treatment": "post-growth",
+  "treatmentDetail": "HPHT annealing",
   "certificate": "IGI",
   "availability": "ready",
   "sizes": {
@@ -1243,6 +1270,7 @@
    "clarity": "VS"
   },
   "treatment": "as-grown",
+  "treatmentDetail": null,
   "certificate": "IGI",
   "availability": "ready",
   "sizes": null,
@@ -1278,6 +1306,7 @@
    "clarity": "VS"
   },
   "treatment": "post-growth",
+  "treatmentDetail": "HPHT annealing",
   "certificate": "IGI",
   "availability": "ready",
   "sizes": null,
@@ -1316,6 +1345,7 @@
    "clarity": "VS"
   },
   "treatment": "as-grown",
+  "treatmentDetail": null,
   "certificate": "IGI",
   "availability": "made-to-order",
   "sizes": {

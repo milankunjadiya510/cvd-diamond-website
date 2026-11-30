@@ -13,7 +13,7 @@ export type Fluorescence = (typeof FLUORESCENCE)[number];
 export type Treatment = 'as-grown' | 'post-growth';
 export type Status = 'available' | 'on-hold' | 'sold';
 
-export interface Stone {
+interface StoneBase {
   /** Stock number, for example "D-10234". */
   id: string;
   shape: Shape;
@@ -35,7 +35,6 @@ export interface Stone {
   lab: 'IGI' | 'GIA';
   reportNo: string;
   growth: 'CVD';
-  treatment: Treatment;
   /** Weight of the CVD rough the stone was cut from, if recorded. */
   roughCarat?: number;
   /** Price in US$. null means "price on request". */
@@ -46,12 +45,30 @@ export interface Stone {
   hasVideo: boolean;
 }
 
+/** The exact-treatment invariant: post-growth records cannot exist without a named treatment. */
+export type TreatmentInfo =
+  | { treatment: 'as-grown'; treatmentDetail: null }
+  | { treatment: 'post-growth'; treatmentDetail: string };
+
+export type Stone = StoneBase & TreatmentInfo;
+
+/** Runtime guard for imported JSON and future CMS data. */
+export function assertTreatmentInfo(value: unknown, reference: string): asserts value is TreatmentInfo {
+  if (!value || typeof value !== 'object') throw new TypeError(`${reference}: treatment data is missing`);
+  const item = value as Record<string, unknown>;
+  if (item.treatment === 'as-grown' && item.treatmentDetail === null) return;
+  if (item.treatment === 'post-growth' && typeof item.treatmentDetail === 'string' && item.treatmentDetail.trim()) return;
+  throw new TypeError(`${reference}: post-growth treatment must be named; as-grown treatmentDetail must be null`);
+}
+
 /**
  * All stones. Milestone 1 reads the sample file; Milestone 2 replaces this with the
  * Payload CMS API so the site rebuilds from your real stock.
  */
 export function getStones(): Stone[] {
-  return sample as Stone[];
+  const items = sample as unknown[];
+  items.forEach((item, index) => assertTreatmentInfo(item, `Stone ${(item as { id?: string })?.id ?? index}`));
+  return items as Stone[];
 }
 
 export const shapeLabel = (shape: Shape): string => SHAPE_LABELS[shape];
@@ -75,10 +92,13 @@ export function stoneName(stone: Stone): string {
 /** Short card title, for example "Oval 1.02 ct". */
 export const stoneShortName = (stone: Stone): string => `${shapeLabel(stone.shape)} ${caratText(stone.carat)} ct`;
 
-export const treatmentText = (t: Treatment): string =>
-  t === 'as-grown' ? 'As grown (no post-growth treatment)' : 'Post-growth treated';
+export const treatmentText = (t: Treatment, detail: string | null): string =>
+  t === 'as-grown'
+    ? 'As grown (report states no post-growth treatment)'
+    : `Post-growth treated: ${detail ?? '[exact treatment to confirm]'}`;
 
-export const treatmentShort = (t: Treatment): string => (t === 'as-grown' ? 'As grown' : 'Treated');
+export const treatmentShort = (t: Treatment, detail: string | null): string =>
+  t === 'as-grown' ? 'As grown' : `Post-growth: ${detail ?? '[confirm]'}`;
 
 export function finishShort(grade: FinishGrade | null): string {
   if (!grade) return '–';

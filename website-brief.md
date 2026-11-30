@@ -268,7 +268,7 @@ Each country has its own rules, so confirm these with your export agent, CA, or 
 - [ ] Business details: legal name, GST number, address, grievance officer name and contact (phone, email and WhatsApp number received)
 - [ ] Product list in Excel: diamonds with certificate numbers, and jewellery with metal, weights, diamond details, and price. To start, 10 rows of your current stock list are enough (you can remove the prices).
 - [ ] Your export setup: the courier you use for international parcels, the countries you already ship to, and how you handle import duties
-- [ ] Photos and videos: white-background product photos, 360° diamond videos, and photos of jewellery being worn
+- [ ] Photos and videos: white-background product photos, 360° stone videos, real partner portraits, and real workshop photos. Follow `brand/photo-brief.md`. AI illustrations may explain a process, but they must not be used as evidence of the real workshop, people, products, certificates or hallmarks.
 - [ ] Certificate PDFs or report numbers
 - [ ] Your policies: returns, exchange, buyback, warranty, shipping
 - [ ] Your story for the About page: received. Still needed: each partner's area, the founding year, which stones your families have cut, and photos of the partners and the workshop
@@ -328,7 +328,7 @@ Most important first:
 
 1. **Milestone 1 (done, with sample data):** the diamond search and stone pages, so you can review a working version. Screenshots are in `screenshots/build/`.
 2. **Milestone 2:** the Payload admin, with Excel upload for your stock list.
-3. **Milestone 3:** jewellery pages, home page, "For jewellers", guides, and policy pages. The jewelry listing and product pages are built, with 30 sample designs (19 gold, 11 silver) until you send your real designs, prices and photos.
+3. **Milestone 3:** jewelry pages, home page, "For jewelers", guides, and policy pages. Done so far: the jewelry listing and 30 sample product pages, the complete Learn page, the complete Contact interface, original educational illustrations, and the real-photography brief. Still needed: Custom design, For jewelers, International orders, policies, real products and media, and home page polish.
 4. **Milestone 4:** domain, hosting, Google Search Console and Analytics, then launch.
 
 To keep going, I need:

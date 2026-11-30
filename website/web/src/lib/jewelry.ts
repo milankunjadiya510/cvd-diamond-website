@@ -1,7 +1,7 @@
 // Jewelry data and text. Used by the pages (server) and by the product page script (browser).
 import sample from '../data/jewelry.sample.json';
 import { SHAPE_LABELS, type Shape } from './shapes';
-import { caratText, type Treatment } from './stones';
+import { assertTreatmentInfo, caratText, type TreatmentInfo } from './stones';
 
 export const CATEGORIES = {
   'engagement-rings': 'Engagement rings',
@@ -19,7 +19,7 @@ export type Category = keyof typeof CATEGORIES;
 
 export type GoldColor = 'yellow' | 'white' | 'rose';
 
-export interface Jewelry {
+interface JewelryBase {
   /** Design code, for example "R-0101". */
   code: string;
   name: string;
@@ -38,7 +38,6 @@ export interface Jewelry {
   totalCarat: number;
   stoneCount: number;
   quality: { color: string; clarity: string };
-  treatment: Treatment;
   certificate: 'IGI';
   availability: 'ready' | 'made-to-order';
   sizes: { ring?: string[]; length?: string[]; bangle?: string[]; letter?: boolean } | null;
@@ -48,8 +47,14 @@ export interface Jewelry {
   order: number;
 }
 
+export type Jewelry = JewelryBase & TreatmentInfo;
+
 /** All jewelry. Milestone 2 replaces the sample file with Payload CMS. */
-export const getJewelry = (): Jewelry[] => sample as Jewelry[];
+export const getJewelry = (): Jewelry[] => {
+  const items = sample as unknown[];
+  items.forEach((item, index) => assertTreatmentInfo(item, `Jewelry ${(item as { code?: string })?.code ?? index}`));
+  return items as Jewelry[];
+};
 
 export const jewelryPath = (item: Jewelry): string => `/jewelry/${item.slug}/`;
 

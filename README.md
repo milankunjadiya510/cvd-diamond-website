@@ -38,7 +38,7 @@ Other commands (run them inside `website\web`):
 |---|---|
 | `npm run build` | Builds the site into `website\web\dist` and runs the wording check |
 | `npm run preview` | Shows the built site at http://localhost:4321 |
-| `npm run check` | Checks the code for errors |
+| `npm run check` | Type-checks the code and tests the Contact inquiry message builder |
 | `npm run sample-data` | Regenerates the sample stock in `src\data\stones.sample.json` |
 | `npm run sample-jewelry` | Regenerates the 30 sample jewelry designs in `src\data\jewelry.sample.json` |
 | `npm run brand-assets` | Redraws the logo files, favicon, app icon, share image and profile picture |
@@ -51,15 +51,17 @@ Don't open the `dist` folder through XAMPP (http://localhost/...). The site's li
 
 - **Milestone 1 (done, sample data):**
   - home page
-  - diamond search with filters, presets, grid and table views
-  - bulk WhatsApp and email enquiry, and Excel download
+  - laboratory-grown diamond search with filters, presets, grid and table views
+  - bulk WhatsApp and email inquiry, and Excel download
   - currency switcher (US$ base)
   - shortlist
   - one page per stone
-  - wording check against BIS IS 19469:2025
+  - wording check against BIS IS 19469:2025, including the full-term and American English rules
 - **Milestone 2 (next):** Payload CMS admin with Excel upload for the real stock list.
-- **Milestone 3:** jewellery pages, "For jewellers", guides, policy pages, home page polish.
-  - Started: the jewelry listing (`/jewelry/`) and one page per design, with 30 sample designs in gold and silver. Their weights and prices are examples.
+- **Milestone 3:** jewelry pages, "For jewelers", guides, policy pages, home page polish.
+  - Done: the jewelry listing (`/jewelry/`) and one page per design, with 30 sample designs in gold and silver.
+  - Done: complete Learn and Contact pages, original educational illustrations, and `brand/photo-brief.md` for real photography.
+  - Still to do: Custom design, For jewelers, International orders, policy pages, real product media and home page polish.
 - **Milestone 4:** domain, hosting, Google Search Console and Analytics, launch.
 
-Placeholders shown in [brackets] are listed in `website/web/src/config/site.ts`. They include the company details, business hours, reply time and exchange terms. The site text is in American English, and the build fails on British spellings such as "jewellery" or "colour". The site shows a "preview with sample stock" banner, and asks search engines not to index it, until `PUBLIC_PREVIEW=false` is set at launch.
+The sample jewelry weights and prices are examples. Placeholders shown in [brackets] are listed in `website/web/src/config/site.ts`. They include the company details, business hours, reply time and exchange terms. The site text is in American English, and the build fails on British spellings such as "jewellery" or "colour", on banned terminology, and on an unqualified use of "diamond". The site shows a "preview with sample stock" banner and asks search engines not to index it until `PUBLIC_PREVIEW=false` is set at launch. Contact remains noindex until its company and availability details are confirmed.
