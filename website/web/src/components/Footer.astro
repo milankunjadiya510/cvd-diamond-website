@@ -1,0 +1,35 @@
+---
+import { site } from '../config/site';
+
+const columns = [
+  { title: 'Diamonds', links: [['Search all', '/laboratory-grown-diamonds/'], ['Your shortlist', '/shortlist/']] },
+  { title: 'Jewellery', links: [['Gold and silver', '/jewellery/'], ['Custom design', '/custom-design/']] },
+  { title: 'For jewellers', links: [['Trade supply', '/for-jewellers/']] },
+  { title: 'Help', links: [['International orders', '/international-orders/'], ['Learn', '/learn/'], ['Contact', '/contact/']] },
+  { title: 'Company', links: [['About us', '/about/']] },
+];
+---
+
+<footer class="mt-16 bg-[#1e1e1e] text-sm text-[#d8d6d0]">
+  <div class="wrap grid grid-cols-2 gap-8 py-12 md:grid-cols-5">
+    {
+      columns.map((col) => (
+        <div>
+          <h2 class="mb-3 font-sans text-sm font-semibold text-white">{col.title}</h2>
+          <ul class="space-y-2">
+            {col.links.map(([label, href]) => (
+              <li>
+                <a href={href} class="no-underline hover:underline">{label}</a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))
+    }
+  </div>
+  <div class="wrap border-t border-[#3a3a3a] py-6 text-xs leading-relaxed text-[#a9a7a1]">
+    <p>{site.legalName} · {site.address} · GSTIN {site.gstin} · IEC {site.iec}</p>
+    <p>All diamonds we sell are laboratory-grown diamonds (CVD), cut and polished in our Surat workshop.</p>
+    <p>Hours: {site.hours}. Email <a href={`mailto:${site.email}`}>{site.email}</a>.</p>
+  </div>
+</footer>
