@@ -607,6 +607,15 @@ Platforms:
 
 Content was rephrased for compliance with licensing restrictions.
 
+## Update: reference sites reviewed on 1 December 2026
+
+The business asked for three more sites to be reviewed as references: aimratejewels.com, udhrashexport.com and giva.co.
+
+- **aimratejewels.com** (read): a small manufacturer site with WhatsApp "Inquire Now" buttons, men's and women's collections, best sellers and new arrivals with "New" badges, and one design offered in several metals. It shows no certificates, grades, gold or stone weights, filters, size guide or policies, and it uses terms the BIS rules ban ("lab-grown", "Real Gold").
+- **udhrashexport.com** and **giva.co**: could not be read (certificate errors on the connection). Nothing from them is verified.
+
+What the site took from the review: "New" badges, a New arrivals filter and a Ready to ship filter on the jewelry listing. What it did not take: any product, name, photo, price or wording. The site's catalog is original, and its terminology follows BIS IS 19469:2025.
+
 ## Appendix: screenshots
 
 These are in `screenshots/competitors/`, captured on 30 November 2026:

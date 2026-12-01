@@ -30,9 +30,18 @@ if (root) {
       .join('');
     const tooMany = forSale.length > MAX_STONES_PER_MESSAGE;
     note.hidden = !tooMany;
-    wa.classList.toggle('is-disabled', tooMany || !forSale.length);
-    mail.classList.toggle('is-disabled', tooMany || !forSale.length);
-    if (!tooMany && forSale.length) {
+    const disabled = tooMany || !forSale.length;
+    for (const a of [wa, mail]) {
+      a.classList.toggle('is-disabled', disabled);
+      // Without an href the link can't be opened by keyboard either, so it never sends an old list.
+      if (disabled) {
+        a.removeAttribute('href');
+        a.setAttribute('aria-disabled', 'true');
+      } else {
+        a.removeAttribute('aria-disabled');
+      }
+    }
+    if (!disabled) {
       wa.href = whatsappLink(listMessage(forSale, trade.checked));
       mail.href = emailLink(listSubject(forSale), listMessage(forSale, trade.checked));
     }

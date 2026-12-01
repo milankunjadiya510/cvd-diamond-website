@@ -1,6 +1,9 @@
 export interface ContactInquiry {
   buyer: string;
   topic: string;
+  name?: string;
+  email?: string;
+  phone?: string;
   country?: string;
   reference?: string;
   question?: string;
@@ -13,9 +16,16 @@ export function contactMessage(input: ContactInquiry): string {
   const country = input.country?.trim();
   const reference = input.reference?.trim();
   const question = input.question?.trim();
-  const lines = [`Hello, I'm a ${buyer}${country ? ` in ${country}` : ''}. I'm contacting you about ${topic}.`];
+  const name = input.name?.trim();
+  const email = input.email?.trim();
+  const phone = input.phone?.trim();
+  const lines = [
+    `Hello, I'm ${name ? `${name}, ` : ''}a ${buyer}${country ? ` in ${country}` : ''}. I'm contacting you about ${topic}.`,
+  ];
   if (reference) lines.push(`Reference: ${reference}`);
   lines.push(question ? `Question: ${question}` : 'Please send me more information.');
+  if (email) lines.push(`My email: ${email}`);
+  if (phone) lines.push(`My phone or WhatsApp: ${phone}`);
   return lines.join('\n');
 }
 

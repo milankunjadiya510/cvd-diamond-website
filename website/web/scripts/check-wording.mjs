@@ -13,16 +13,21 @@ const BANNED = [
   [/\blab[\s-]?created\b/i, 'use "laboratory-created diamond" in full'],
   [/\blab[\s-]?diamonds?\b/i, 'use "laboratory-grown diamond" in full'],
   [/\bLGDs?\b/, 'abbreviation not allowed'],
-  [/\breal diamonds?\b/i, '"real" is reserved for natural diamonds'],
-  [/\bgenuine diamonds?\b/i, '"genuine" is reserved for natural diamonds'],
+  // Reserved for natural diamonds, even with the full term in between: "real laboratory-grown
+  // diamond" is still misleading.
+  [/\breal\s+(?:laboratory-(?:grown|created)\s+)?diamonds?\b/i, '"real" is reserved for natural diamonds'],
+  [/\bgenuine\s+(?:laboratory-(?:grown|created)\s+)?diamonds?\b/i, '"genuine" is reserved for natural diamonds'],
+  [/\bprecious\s+(?:laboratory-(?:grown|created)\s+)?(?:diamonds?|stones?|gems?)\b/i, '"precious" is reserved for natural diamonds'],
+  [/\bpure\b/i, 'not allowed for laboratory-grown diamonds'],
   [/\bcultured\b/i, 'not allowed for laboratory-grown diamonds'],
-  [/\bnature'?s\b/i, 'not allowed for laboratory-grown diamonds'],
+  // Straight or curly apostrophe: the site's text uses "’".
+  [/\bnature['‘’]?s\b/i, 'not allowed for laboratory-grown diamonds'],
   [/\bearth[\s-]friendly\b/i, 'not allowed for laboratory-grown diamonds'],
   [/\beco[\s-]friendly\b/i, 'avoid unless your adviser approves the claim'],
 ];
 const BARE_DIAMOND = /(?<!laboratory-grown )(?<!laboratory-grown-)(?<!laboratory-created )(?<!laboratory-created-)(?<!natural )\bdiamonds?\b/i;
 // Allowed in comparisons, but worth a human look.
-const REVIEW = [/\bnatural\b/i, /\bpure\b/i, /\bsustainab/i];
+const REVIEW = [/\bnatural\b/i, /\bsustainab/i];
 // The site uses American English. These British spellings fail the build too.
 const BRITISH = [
   [/\bjewell(?:ery|er|ers|ed)\b/i, 'jewelry, jeweler'],

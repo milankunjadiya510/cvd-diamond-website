@@ -4,9 +4,14 @@ import { MAX_STONES_PER_MESSAGE } from '../lib/enquiry';
 ---
 
 <Base title="Your shortlist" description="Stones you saved. Send them to us in one WhatsApp message or email." noindex>
+  <section class="page-hero">
+    <div class="wrap hero-in">
+      <p class="eyebrow">Saved stones</p>
+      <h1 class="title-xl mt-4">Your shortlist</h1>
+      <p class="lede mt-4">Saved on this device only. Send the whole list to us in one message.</p>
+    </div>
+  </section>
   <section class="wrap pt-8" data-shortlist>
-    <h1 class="text-3xl">Your shortlist</h1>
-    <p class="mt-2 text-muted">Saved on this device only. Send the whole list to us in one message.</p>
 
     <div id="shortlist-actions" class="mt-5 flex flex-wrap items-center gap-3" hidden>
       <a id="shortlist-wa" class="btn btn-wa" target="_blank" rel="noopener">Send list on WhatsApp</a>
@@ -18,7 +23,7 @@ import { MAX_STONES_PER_MESSAGE } from '../lib/enquiry';
       </p>
     </div>
 
-    <p id="shortlist-empty" class="mt-8 text-muted">
+    <p id="shortlist-empty" class="empty">
       Nothing saved yet. Tap the heart on any stone to add it. <a href="/laboratory-grown-diamonds/">Search laboratory-grown diamonds</a>
     </p>
     <div id="shortlist-items" class="stone-grid mt-6"></div>

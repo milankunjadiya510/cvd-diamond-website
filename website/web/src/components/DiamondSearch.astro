@@ -125,10 +125,6 @@ const grades = ['Excellent', 'Very good', 'Good'];
               {FLUORESCENCE.map((f) => <label class="chip"><input type="checkbox" name="fluor" value={f} /><span>{f}</span></label>)}
             </fieldset>
             <fieldset>
-              <legend class="filter-label">Certificate</legend>
-              {['IGI', 'GIA'].map((l) => <label class="chip"><input type="checkbox" name="lab" value={l} /><span>{l}</span></label>)}
-            </fieldset>
-            <fieldset>
               <legend class="filter-label">Treatment</legend>
               <label class="chip"><input type="checkbox" name="treat" value="as-grown" /><span>As grown</span></label>
               <label class="chip"><input type="checkbox" name="treat" value="post-growth" /><span>Post-growth treated</span></label>

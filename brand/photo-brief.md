@@ -1,6 +1,6 @@
 # Seedlight Atelier photography brief
 
-The site uses original diagrams for education and contact pages. Do not use an invented AI image as proof of the workshop, a product, a partner or a certificate. Those trust images must show the real business.
+The site uses original diagrams for education and contact pages. Do not use an invented AI image as proof of the workshop, a product or a certificate. The site shows no photos of individual people (decided 1 December 2026). Those trust images must show the real business.
 
 ## Workshop hero
 
@@ -17,13 +17,6 @@ The site uses original diagrams for education and contact pages. Do not use an i
 - **Files:** three photographs, each 1,200 × 900 px.
 - **Shots:** the real CVD rough held with clean tweezers; planning or marking the rough; polishing a stone at the real unit.
 - **Accuracy:** preserve the true color and scale. Do not add sparkle, fire, or facets in editing.
-
-## Partner portraits
-
-- **Use:** Our story page.
-- **Files:** Milan and Ashvin, each 1,200 × 1,200 px.
-- **Shot:** waist-up portrait in the real office or workshop. Use the same camera height, background, light and crop for both partners.
-- **Do not:** replace either person with an AI-generated face, smooth skin heavily, or fabricate the location.
 
 ## Product photography
 

@@ -6,11 +6,8 @@ import sitemap from '@astrojs/sitemap';
 // Pages kept out of the sitemap (they carry "noindex").
 const NOINDEX = [
   '/shortlist/',
-  '/custom-design/',
-  '/for-jewelers/',
   // Keep Contact out of the sitemap until legal details, address, hours and reply time are confirmed.
   '/contact/',
-  '/international-orders/',
 ];
 
 export default defineConfig({

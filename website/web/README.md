@@ -6,18 +6,33 @@ Setup steps and project status are in the main `README.md`, two folders up.
 
 | Path | What it holds |
 |---|---|
-| `src/pages/` | One file per page or route. Stone pages come from `laboratory-grown-diamonds/[slug].astro` |
-| `src/components/` | Header, footer, logo, cards, and the laboratory-grown diamond search |
+| `src/pages/` | One file per page or route. Stone pages come from `laboratory-grown-diamonds/[slug].astro`, jewelry pages from `jewelry/[slug].astro` (watch pages too, with extra rows for the case, movement, dial, crystal, strap or bracelet and wrist size) |
+| `src/pages/laboratory-grown-diamonds/shape/[shape].astro` | SEO landing page per shape, for example `/laboratory-grown-diamonds/shape/oval/` |
+| `src/pages/jewelry/category/[category].astro` | SEO landing page per jewelry category, for example `/jewelry/category/earrings/` |
+| `src/pages/custom-design.astro` | Custom design page with the design brief builder |
+| `src/pages/for-jewelers.astro` | Trade page for jewelers with the trade inquiry builder (trade prices on request) |
+| `src/pages/policies/` | Policies hub and one page per policy, built from `src/lib/policies.ts` |
+| `src/pages/international-orders.astro` | International orders: order steps, payment, shipping, duties, documents, currencies and FAQ |
+| `src/pages/images/` | Product images drawn at build time (one PNG per shape and per jewelry category) for structured data and sharing, until real photos arrive |
+| `src/components/` | Header, footer, logo, cards, the hero gem drawing (`GemArt.astro`) and the laboratory-grown diamond search |
 | `src/assets/brand/` | Logo lockups that `Logo.astro` puts in the page. Made by `scripts/brand-assets.mjs` |
-| `src/assets/editorial/` | Original CVD, grading-report and contact illustrations used by Learn and Contact |
-| `src/lib/` | Shared logic: stock data, filters, card and table HTML, inquiry links, currency formatting |
-| `src/scripts/` | Small browser scripts: search, shortlist, currency switcher |
+| `src/assets/editorial/` | Original CVD, IGI report and contact illustrations used by Learn and Contact |
+| `src/lib/` | Shared logic: stock and jewelry data, filters, card and table HTML, inquiry links and messages (`enquiry.ts`, `contact-message.ts`, `custom-message.ts`, `trade-message.ts`), landing page text (`landing.ts`), product images (`product-image.ts`), currency formatting |
+| `src/scripts/` | Small browser scripts: site-wide motion and shortlist (`global.ts`), search, shortlist page, home shape explorer, jewelry listing and product, Contact and Custom design forms |
+| `src/styles/global.css` | The design system: brand colors, Jost type scale, buttons, cards, sections, animations. All motion stops when the visitor asks for reduced motion |
 | `src/config/site.ts` | Business details, currencies and menu. Placeholders are in [brackets] |
-| `src/data/stones.sample.json` | Sample stock. Replaced by Payload CMS in Milestone 2 |
-| `src/data/jewelry.sample.json` | 30 sample jewelry designs, made by `scripts/generate-sample-jewelry.mjs`. Replaced by Payload CMS |
+| `src/data/stones.sample.json` | Sample stock, all IGI certified. Replaced by Payload CMS in Milestone 2 |
+| `src/data/jewelry.sample.json` | 65 original sample designs: 50 pieces of jewelry and 15 watches (35 flagged `isNew`, including every watch), made by `scripts/generate-sample-jewelry.mjs`. Watches carry a `watch` object with their details. Replaced by Payload CMS |
+| `public/site.webmanifest` | Web app manifest (name, colors, icons) |
 | `scripts/check-wording.mjs` | Fails the build on banned terminology, bare "diamond" wording and British spellings |
-| `scripts/check-contact.mjs` | Regression checks for the Contact inquiry message builder |
+| `scripts/check-contact.mjs` | Regression checks for the Contact, Custom design and trade inquiry message builders |
 | `scripts/brand-assets.mjs` | Draws every logo file from one set of measurements (`npm run brand-assets`). Letters come from `brand-glyphs.json` (Jost outlines) |
+
+## Design and motion
+
+- Brand palette and Jost (300 and 400 only), as in the brand guide.
+- Sections fade in as they scroll into view (`data-reveal`), numbers count up (`data-count`), and pages fade into each other in browsers that support view transitions.
+- Without JavaScript, every section still shows; with reduced motion, nothing moves.
 
 ## Commands
 
@@ -26,5 +41,5 @@ npm install          # once
 npm run dev          # http://localhost:4321
 npm run build        # build into dist/ and run the wording check
 npm run preview      # view the built site
-npm run check        # type check and Contact message tests
+npm run check        # type check and message builder tests
 ```
