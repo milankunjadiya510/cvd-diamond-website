@@ -27,6 +27,7 @@ Setup steps and project status are in the main `README.md`, two folders up.
 | `scripts/check-wording.mjs` | Fails the build on banned terminology, bare "diamond" wording and British spellings |
 | `scripts/check-contact.mjs` | Regression checks for the Contact, Custom design and trade inquiry message builders |
 | `scripts/brand-assets.mjs` | Draws every logo file from one set of measurements (`npm run brand-assets`). Letters come from `brand-glyphs.json` (Jost outlines) |
+| `wrangler.jsonc` | Cloudflare hosting: serves `dist/` as static files. Setup steps are under "Put the site online" in the main `README.md` |
 
 ## Design and motion
 

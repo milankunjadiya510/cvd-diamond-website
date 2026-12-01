@@ -53,7 +53,7 @@ inclusion: always
 - Design (1 December 2026 redesign): premium editorial layout in the brand palette, defined in `src/styles/global.css`. Motion (scroll reveal, counters, hover effects, view transitions) must stop under reduced motion and the page must work without JavaScript. Button hover states must keep text readable: never Seed Gold behind small text.
 - Forms: Contact, Custom design and For jewelers store nothing. They build a WhatsApp or email message (`src/lib/contact-message.ts`, `src/lib/custom-message.ts`, `src/lib/trade-message.ts`), including the buyer's name, email and phone if given. Keep `scripts/check-contact.mjs` passing.
 - Performance budget: little JavaScript, one self-hosted font (Jost), and video that loads only when tapped. The target is a mobile Lighthouse score of 90 or more.
-- Hosting plan: Cloudflare for the site, and a small server in India for the Payload admin.
+- Hosting: Cloudflare Workers static assets on the free plan (`website/web/wrangler.jsonc`, Worker name `seedlight-atelier`). Workers Builds builds `main` on every push (Path `website/web`, build command `npm run build`, deploy command `npx wrangler deploy`), so a failed wording check blocks the deploy. The `SITE_URL` build variable sets `site` in `astro.config.mjs`; canonical links, share images, the sitemap and the page links in inquiries are built from it. Set `PUBLIC_PREVIEW=false` there only at launch. Don't use GitHub Pages: its rules don't allow business sites, and the links expect the domain root. Setup steps are in `README.md`. The Payload admin will run on a small server in India.
 
 ## Confirmed business details (1 December 2026)
 - Hours: Monday to Saturday, 9 a.m. to 7 p.m. India time (IST). Reply time: within 4 business hours. Both in `site.ts`.

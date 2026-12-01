@@ -252,6 +252,11 @@ All changes below are committed to `main` and pushed. `npm run check` and `npm r
 - Confirmed by the business and now on the site: hours (Monday to Saturday, 9 a.m. to 7 p.m. IST), reply time (within 4 business hours), making time (typically 15 to 20 business days), BIS hallmark on silver jewelry and on gold watch cases, free worldwide shipping, free return shipping, office visits by appointment only, and the stones the families have cut (natural diamonds, and more recently laboratory-grown diamonds).
 - The Learn contents bar was redesigned as numbered pills that follow the section being read (tested by scrolling a real Chrome page to every section), and it turns white with a shadow once it sticks.
 
+### Hosting
+
+- Cloudflare hosting is set up in the code: `website/web/wrangler.jsonc` serves the built site as static files, and the `SITE_URL` build variable sets the site's address. Before this change, every canonical link and share image, and the page link in 1,624 of the 2,766 WhatsApp and email inquiry links, pointed to www.example.com.
+- The Cloudflare account and project still have to be created. The steps are in `README.md`.
+
 ### Still open
 
 - The remaining policy terms and company details, then a legal review.

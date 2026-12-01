@@ -48,6 +48,30 @@ The site downloads its font (Jost) the first time you run `npm run dev` or `npm 
 
 Don't open the `dist` folder through XAMPP (http://localhost/...). The site's links expect to sit at the top of a domain, so pages break inside a sub-folder. Use `npm run preview` instead.
 
+## Put the site online (Cloudflare)
+
+Cloudflare hosts the site on its free plan and builds it from this GitHub repository. After the first setup, every push to `main` goes live within a few minutes. A build that fails the wording check is not published. `website/web/wrangler.jsonc` tells Cloudflare to serve the built pages as static files.
+
+First-time setup:
+
+1. Create a free account at https://dash.cloudflare.com/sign-up.
+2. Open **Workers & Pages**, select **Create application**, then **GitHub**. Allow Cloudflare to read the `cvd-diamond-website` repository.
+3. Select the repository and enter these settings:
+
+   | Setting | Value |
+   |---|---|
+   | Project name | `seedlight-atelier` (it must match `name` in `wrangler.jsonc`) |
+   | Build command | `npm run build` |
+   | Deploy command | `npx wrangler deploy` (the default) |
+   | Advanced settings > Path | `website/web` |
+
+4. Select **Save and Deploy**. When the build finishes, Cloudflare shows the site's address, for example `https://seedlight-atelier.<your-subdomain>.workers.dev`.
+5. In the project, open **Settings** > **Build** > **Variables and secrets**, add `SITE_URL` with that address, and save. Then start a new build: retry the latest build under **Deployments** > **View build history**, or push any change to `main`. Until `SITE_URL` is set, canonical links, share images and the page links inside WhatsApp and email inquiries point to example.com.
+
+At launch, connect the real domain to the project in Cloudflare, change `SITE_URL` to it, and add `PUBLIC_PREVIEW` with the value `false` so search engines can index the site.
+
+The site doesn't use GitHub Pages. GitHub's rules don't allow it to host an online business, and the site's links expect to sit at the top of a domain.
+
 ## Status
 
 - **Milestone 1 (done, sample data):**
