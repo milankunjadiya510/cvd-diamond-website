@@ -335,6 +335,8 @@ Notes:
 
 ### 6.1 Features for launch (enquiry only)
 
+> Update, 1 December 2026: every stone is IGI certified, so the GIA filter and the GIA verify link below were dropped. The site names no other lab.
+
 1. **Loose-diamond search**
    - Filters:
      - shape (with icons)
@@ -615,6 +617,15 @@ The business asked for three more sites to be reviewed as references: aimratejew
 - **udhrashexport.com** and **giva.co**: could not be read (certificate errors on the connection). Nothing from them is verified.
 
 What the site took from the review: "New" badges, a New arrivals filter and a Ready to ship filter on the jewelry listing. What it did not take: any product, name, photo, price or wording. The site's catalog is original, and its terminology follows BIS IS 19469:2025.
+
+## Update: reference screenshots reviewed on 2 December 2026
+
+The owner shared screenshots of Cygni Jewels (home and diamond listing) and Udhrash Export (home and diamond listing).
+
+- **Cygni Jewels:** a New York jeweler. Its diamond listing shows every filter at once: shape tiles, color, clarity and cut as buttons, carat and price sliders with number boxes, and a "Singles / Pairs" switch. It showed 0 stones ("Upcoming products"). It uses "Certified Lab Grown" and "Non-Certified Lab Grown".
+- **Udhrash Export:** a Surat cutter and exporter, close to this business. Its listing has a search by stone number or report number, a grid or table switch, sliders for price and weight, a clarity slider, cards with measurements, depth and table, "Load more", a 4Cs section, and a dark call to action for custom sizes and matched pairs. Its home page has a trust strip under the hero, three paths (loose stones, jewelry, custom), a numbers section and an Instagram gallery. It uses "lab-grown".
+
+What the site took (layout and features only): the filter panel with everything in view, the stock and report number search, the measurement line on cards, the 4Cs section under the results and a payment methods row in the footer. Details are in `site-audit.md`. No products, names, photos, prices or wording were copied.
 
 ## Appendix: screenshots
 
