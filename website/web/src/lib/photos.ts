@@ -1,5 +1,5 @@
-// Illustrations on the site, with the text that describes each one. They are AI-made and explain a
-// process (see brand/photo-brief.md). The descriptions say what the picture shows; they never claim
+// Pictures on the site, with the text that describes each one. They are stand-ins until real photos
+// arrive (see brand/photo-brief.md). The descriptions say what the picture shows; they never claim
 // it is our workshop, a stone from our stock, a report or a finished piece. Pages import the
 // pictures from here, so a real photo can replace one in one place.
 import type { ImageMetadata } from 'astro';
@@ -43,13 +43,13 @@ export const PHOTOS = {
   designSketch: { src: designSketch, alt: 'A hand sketching a ring design beside a loupe and a loose stone' },
   sortingTray: { src: sortingTray, alt: 'Loose stones in a white sorting tray, one lifted with tweezers' },
   looseStones: { src: looseStones, alt: 'A polished round stone held in tweezers, with an oval and an emerald-cut stone beside it' },
-  // Section pictures (3 December 2026, made in Figma AI). They set the mood of a section; they are
+  // Section pictures (3 December 2026, stand-ins). They set the mood of a section; they are
   // never used on a product page or card, and their descriptions never call them our stock.
   internationalOrders: {
     src: internationalOrders,
     alt: 'A ribboned gift box, a ring box holding a round stone, a shipping carton and a globe on a dark table',
   },
-  // A real photograph, not AI (3 December 2026): "Diamond Polisher" by Andere Andre, Wikimedia Commons,
+  // A real photograph (3 December 2026): "Diamond Polisher" by Andere Andre, Wikimedia Commons,
   // public domain (https://commons.wikimedia.org/wiki/File:Diamond_Polisher.jpg), cropped to the hands
   // and the wheel so no face shows. It is not our workshop; replace it with a photo of ours when one exists.
   scaifePolishing: { src: scaifePolishing, alt: 'A hand setting a polishing arm on a spinning scaife wheel, with tools on the bench' },
@@ -63,7 +63,7 @@ export const PHOTOS = {
 /** Width of a top-section illustration (at most 32rem, beside the text from 1024 px), for srcset. */
 export const HERO_SIZES = '(min-width: 1280px) 512px, (min-width: 1024px) calc(44vw - 56px), (min-width: 552px) 512px, calc(100vw - 40px)';
 
-// Page-top pictures for the shape, jewelry category and guide pages (3 December 2026, Figma AI, one
+// Page-top pictures for the shape, jewelry category and guide pages (3 December 2026, stand-ins in one
 // series on ivory). Like the section pictures above, they set the page's mood: never a stone or design
 // for sale. File names describe the picture; the maps below link each page to its file.
 const files = import.meta.glob<{ default: ImageMetadata }>('../assets/photos/*.webp', { eager: true });

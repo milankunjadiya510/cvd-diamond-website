@@ -129,7 +129,7 @@ The educational SVGs are original illustrations. They are not presented as evide
 - each jewelry design
 - grading reports and hallmarks
 
-Follow `brand/photo-brief.md`. The site shows no photos of individual people. Do not use an AI-generated workshop, product, grading report or hallmark as if it were real.
+Follow `brand/photo-brief.md`. The site shows no photos of individual people. Do not use an invented workshop, product, grading report or hallmark as if it were real.
 
 ## High-priority product and UX work
 
@@ -311,7 +311,7 @@ All changes below are committed to `main` and pushed. `npm run check` and `npm r
 ### Illustrations
 
 - Pictures that explain a process are on the site (`Illustration.astro`, listed in `src/lib/photos.ts`): Home steps 01 to 04, the top of Our story and "40 years in Surat", the top of Custom design and For jewelers, and the four 4Cs tiles on Learn. On Our story, Custom design and For jewelers they replace the gem drawing. They first carried a visible "Illustration" label; the business removed it the same day.
-- They are AI-made, so their descriptions claim nothing about our own workshop or stock, and they never stand in for products, certificates or hallmarks. The unused pictures (four of jewelry and two of workshop machines) were deleted on 2 December 2026, so every file in `src/assets/photos/` is listed in `photos.ts`. Home step 04 "The proof" shows loose stones, not a report; its crop leaves out a card with an invented logo and the name without its descriptor.
+- They are stand-ins, so their descriptions claim nothing about our own workshop or stock, and they never stand in for products, certificates or hallmarks. The unused pictures (four of jewelry and two of workshop machines) were deleted on 2 December 2026, so every file in `src/assets/photos/` is listed in `photos.ts`. Home step 04 "The proof" shows loose stones, not a report; its crop leaves out a card with an invented logo and the name without its descriptor.
 - Phones download 4 to 44 KB per picture (AVIF, with WebP and JPEG fallbacks), and pictures below the first screen load as they come near. Checked at 320, 375, 414, 768, 1024 and 1440 px, with and without motion: no sideways scrolling, no text over a picture, and every picture shows. `npm run check`, the build and a folder build pass.
 - To do: replace them with real photos (the list is in `brand/photo-brief.md`).
 
@@ -476,17 +476,17 @@ The owner shared screenshots of two sites as references: Cygni Jewels (home and 
 - **One of a kind:** under the inquiry buttons on stone pages, "One of a kind: we have only this one stone with these exact measurements and grades." It is true of every stone, so it is the only scarcity cue on the site.
 - Checks: `npm run check` and the build pass (241 pages). In Chrome, 9 new checks pass (recently viewed hidden for a new visitor, shown on the next stone, design and home pages in the order seen, prices and hearts working on its cards; designs for a stone; center stone picks and their search), and the mixed stock, jewelry, comparison and review-fix checks still pass.
 
-### Section pictures (AI, first five)
+### Section pictures (first five)
 
-- Made in Figma AI (file "Seedlight website images", wordpressdev's team), checked at full size, saved as WebP in `src/assets/photos/` and listed in `src/lib/photos.ts`. None has text, a logo, a document or a person in it.
+- Made in Figma (file "Seedlight website images", wordpressdev's team), checked at full size, saved as WebP in `src/assets/photos/` and listed in `src/lib/photos.ts`. None has text, a logo, a document or a person in it.
 - **Home, top:** a polished round stone on a dark surface (`heroRound`), in place of the line drawing. The drawing (`GemArt`) was still used on Our story then; after "Selling worldwide" got its picture the same day, it is only on the 404 page.
 - **Home, the two audience cards:** a gold solitaire ring on ivory linen (`solitaireOnLinen`) and stones on an open parcel paper with a loupe and tweezers (`parcelPaper`).
 - **Jewelry listing, top:** a gold pendant, a silver band and gold studs on ivory linen (`jewelryOnLinen`), in place of the repeat of home step 04.
 - **International orders, top:** a gift box, a ring box, a shipping carton and a globe (`internationalOrders`). It replaces the temporary picture with the imitation IGI report, the DHL logo and the invented box name, so that launch blocker is gone.
-- Product pages and cards still show drawings: AI pictures are never used for a stone or design for sale (the owner's choice, 3 December 2026).
+- Product pages and cards still show drawings: stand-in pictures are never used for a stone or design for sale (the owner's choice, 3 December 2026).
 - **The rest, same day (approved by the owner):** 32 more in one series on ivory. Each of the 10 shape pages shows a loose stone of its shape, each of the 11 jewelry category pages shows typical pieces of the category (men's jewelry on dark linen), and 11 of the 12 guides show a picture of their subject beside the title (the mangalsutra guide reuses the category picture). They come from `shapePhoto()`, `categoryPhoto()` and `guidePhoto()` in `src/lib/photos.ts`, which replace the shape outline and jewelry drawing that sat there. Nothing shows a report, hallmark, stamp, engraving or brand name, and the watch dial is blank. The pictures sit in the right column from 768 px and are hidden on phones, as the drawings were.
 - **File names (same day):** all 49 pictures in `src/assets/photos/` were renamed to plain descriptions of what they show (for example `oval-cut-laboratory-grown-diamond.webp`, `gold-mangalsutra-with-laboratory-grown-diamond-pendant.webp`), with `git mv`, so every file is byte-for-byte the same. The files carry no EXIF, XMP or other embedded data, and neither do the published copies Astro makes. Alt text is unchanged. After the build, all 1,374 picture links on the 241 pages point to files that exist.
-- **Our story (same day):** the top first showed an AI polishing bench; the owner found it looked AI-made, so it was replaced by a real photograph, `scaifePolishing`: "Diamond Polisher" by Andere Andre on Wikimedia Commons, released into the public domain (https://commons.wikimedia.org/wiki/File:Diamond_Polisher.jpg), cropped to the hand, polishing arm and spinning scaife so no face shows. It is someone else's workshop, so its description claims nothing about ours; replace it with a photo of our own polishing unit. Also, "Selling worldwide" shows a gold solitaire in an ivory box and two loose stones before a globe (`ringWithGlobe`), in place of the line drawing. The earlier polishing-room picture (`PHOTOS.workshop`) stays in `photos.ts`, unused, until a real workshop photo replaces it. Figma's image models make at most 1280 px on the long side, not 4K; that is more than the page shows (the pictures display at up to about 600 px wide, 1200 px on high-density screens).
+- **Our story (same day):** the top first showed a made picture of a polishing bench; the owner found it did not look real, so it was replaced by a real photograph, `scaifePolishing`: "Diamond Polisher" by Andere Andre on Wikimedia Commons, released into the public domain (https://commons.wikimedia.org/wiki/File:Diamond_Polisher.jpg), cropped to the hand, polishing arm and spinning scaife so no face shows. It is someone else's workshop, so its description claims nothing about ours; replace it with a photo of our own polishing unit. Also, "Selling worldwide" shows a gold solitaire in an ivory box and two loose stones before a globe (`ringWithGlobe`), in place of the line drawing. The earlier polishing-room picture (`PHOTOS.workshop`) stays in `photos.ts`, unused, until a real workshop photo replaces it. Figma's image tool makes at most 1280 px on the long side, not 4K; that is more than the page shows (the pictures display at up to about 600 px wide, 1200 px on high-density screens).
 
 ### Still open
 

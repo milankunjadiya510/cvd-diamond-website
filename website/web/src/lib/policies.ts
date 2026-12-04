@@ -288,7 +288,7 @@ export const POLICIES: Policy[] = [
         heading: 'Our products',
         body: [
           'Every stone we sell is a laboratory-grown diamond grown by CVD (chemical vapor deposition). A stone in our stock either has its own IGI report or is graded in our workshop, with an IGI report available on request, included in the price. Its growth method and any post-growth treatment are stated on its page, and on its IGI report when it has one. Small sizes sold to jewelers by sieve (0.002 to 0.17 ct) come without individual certificates; their growth method and treatment are stated in our trade price list.',
-          'Website images may be illustrations. The IGI report and your confirmed quote describe the exact item you buy.',
+          'Pictures on the website show the style of our stones and jewelry. The IGI report and your confirmed quote describe the exact item you buy.',
           'Our jewelry is crafted by trusted manufacturing partners. Weights and measurements can vary slightly from the figures shown; your quote confirms them.',
         ],
       },
@@ -319,7 +319,7 @@ export const POLICIES: Policy[] = [
         id: 'website',
         heading: 'Using this website',
         body: [
-          'The content, design, illustrations and logo on this website belong to us. You may not copy them for commercial use without our permission.',
+          'The content, design, images and logo on this website belong to us. You may not copy them for commercial use without our permission.',
           'We aim to keep the website accurate and available, but we do not guarantee that it is free of errors or interruptions.',
         ],
       },

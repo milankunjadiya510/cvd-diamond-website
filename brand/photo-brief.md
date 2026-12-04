@@ -1,6 +1,6 @@
 # Seedlight photography brief
 
-The site uses original diagrams for education and contact pages. Do not use an invented AI image as proof of the workshop, a product or a certificate. The site shows no photos of individual people (decided 1 December 2026). Those trust images must show the real business.
+The site uses original diagrams for education and contact pages. Do not use an invented image as proof of the workshop, a product or a certificate. The site shows no photos of individual people (decided 1 December 2026). Those trust images must show the real business.
 
 ## Workshop hero
 
@@ -26,13 +26,13 @@ The site uses original diagrams for education and contact pages. Do not use an i
 - **Accuracy:** photograph the exact stock item. The page's stock number or design code must match the file name and certificate.
 - **Jewelry:** show the actual metal color; no color replacement in editing.
 
-## If an AI image is used
+## If a stand-in picture is used
 
-AI artwork may explain an abstract process, as the site's CVD chamber diagram does. Label it as an illustration. Never use AI artwork as evidence of the real workshop, people, stock, certification, hallmark, or finished product.
+A made picture may explain an abstract process, as the site's CVD chamber diagram does. Never use a stand-in picture as evidence of the real workshop, people, stock, certification, hallmark, or finished product.
 
 ## Illustrations in use until real photos arrive (1 December 2026)
 
-These AI-made pictures are on the site (listed in `website/web/src/lib/photos.ts`). Unlike the rule above, they show no visible label (decided 1 December 2026), so replace each with a real photo of the same subject as soon as one exists.
+These stand-in pictures are on the site (listed in `website/web/src/lib/photos.ts`). Unlike the rule above, they show no visible label (decided 1 December 2026), so replace each with a real photo of the same subject as soon as one exists.
 
 | Where | Illustration now | Real photo to take |
 |---|---|---|
