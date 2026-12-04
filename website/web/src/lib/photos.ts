@@ -21,7 +21,7 @@ import internationalOrders from '../assets/photos/insured-international-jewelry-
 import heroRound from '../assets/photos/round-brilliant-laboratory-grown-diamond-on-dark-stone.webp';
 import solitaireOnLinen from '../assets/photos/gold-solitaire-engagement-ring.webp';
 import parcelPaper from '../assets/photos/wholesale-laboratory-grown-diamonds-on-parcel-paper.webp';
-import scaifePolishing from '../assets/photos/diamond-polishing-tang-on-scaife-wheel.webp';
+import ourBenches from '../assets/photos/laboratory-grown-diamond-polishing-benches-surat.webp';
 import ringWithGlobe from '../assets/photos/gold-solitaire-ring-and-loose-stones-with-globe.webp';
 import jewelryOnLinen from '../assets/photos/gold-and-silver-laboratory-grown-diamond-jewelry.webp';
 
@@ -49,10 +49,9 @@ export const PHOTOS = {
     src: internationalOrders,
     alt: 'A ribboned gift box, a ring box holding a round stone, a shipping carton and a globe on a dark table',
   },
-  // A real photograph (3 December 2026): "Diamond Polisher" by Andere Andre, Wikimedia Commons,
-  // public domain (https://commons.wikimedia.org/wiki/File:Diamond_Polisher.jpg), cropped to the hands
-  // and the wheel so no face shows. It is not our workshop; replace it with a photo of ours when one exists.
-  scaifePolishing: { src: scaifePolishing, alt: 'A hand setting a polishing arm on a spinning scaife wheel, with tools on the bench' },
+  // Our own polishing unit in Surat (photo from the business, 4 December 2026), cropped to two benches
+  // so no face shows. A real photo, so its description may say it is our workshop.
+  ourBenches: { src: ourBenches, alt: 'Two scaife polishing benches in our Surat workshop, with polishing arms and tools' },
   ringWithGlobe: { src: ringWithGlobe, alt: 'A gold solitaire ring in an ivory box and two loose round stones in front of a globe' },
   heroRound: { src: heroRound, alt: 'A polished round stone catching warm light on a dark surface' },
   solitaireOnLinen: { src: solitaireOnLinen, alt: 'A gold solitaire ring on ivory linen' },

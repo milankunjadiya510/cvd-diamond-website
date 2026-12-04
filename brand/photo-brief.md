@@ -36,7 +36,7 @@ These stand-in pictures are on the site (listed in `website/web/src/lib/photos.t
 
 | Where | Illustration now | Real photo to take |
 |---|---|---|
-| Our story, top | A real photograph (public domain, Wikimedia Commons "Diamond Polisher" by Andere Andre): a hand on a polishing arm at a spinning scaife, cropped so no face shows. Not our workshop | The workshop hero above |
+| Our story, top | Our own photo (4 December 2026): two scaife benches in our Surat polishing unit, cropped so no face shows. A sharper original camera file would improve it | Done |
 | Our story, "Selling worldwide" | A gold solitaire in an ivory box and two loose stones in front of a globe | Our real packaging with a stone or piece from our range |
 | Our story, "40 years in Surat" | A hand on a polishing arm | Polishing a stone at the real unit, hands only |
 | Home, steps 01 to 03 | Rough in tweezers, marking the rough, a stone on the wheel | CVD rough, planning and polishing above |
