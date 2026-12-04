@@ -479,7 +479,7 @@ The owner shared screenshots of two sites as references: Cygni Jewels (home and 
 ### Section pictures (AI, first five)
 
 - Made in Figma AI (file "Seedlight website images", wordpressdev's team), checked at full size, saved as WebP in `src/assets/photos/` and listed in `src/lib/photos.ts`. None has text, a logo, a document or a person in it.
-- **Home, top:** a polished round stone on a dark surface (`heroRound`), in place of the line drawing. The drawing (`GemArt`) is still used on Our story and the 404 page.
+- **Home, top:** a polished round stone on a dark surface (`heroRound`), in place of the line drawing. The drawing (`GemArt`) was still used on Our story then; after "Selling worldwide" got its picture the same day, it is only on the 404 page.
 - **Home, the two audience cards:** a gold solitaire ring on ivory linen (`solitaireOnLinen`) and stones on an open parcel paper with a loupe and tweezers (`parcelPaper`).
 - **Jewelry listing, top:** a gold pendant, a silver band and gold studs on ivory linen (`jewelryOnLinen`), in place of the repeat of home step 04.
 - **International orders, top:** a gift box, a ring box, a shipping carton and a globe (`internationalOrders`). It replaces the temporary picture with the imitation IGI report, the DHL logo and the invented box name, so that launch blocker is gone.
