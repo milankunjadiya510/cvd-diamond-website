@@ -139,6 +139,7 @@ const GUIDE_PHOTOS: Record<string, [file: string, alt: string]> = {
   'silver-jewelry-with-laboratory-grown-diamonds': ['sterling-silver-jewelry-with-laboratory-grown-diamonds', 'A silver ring, silver stud earrings and a silver pendant set with stones on ivory linen'],
   'engagement-ring-guide': ['engagement-ring-styles-solitaire-halo-three-stone', 'Three engagement ring styles in a row: a solitaire, a halo and a three-stone ring'],
   'mangalsutra-guide': ['gold-mangalsutra-with-laboratory-grown-diamond-pendant', CATEGORY_ALT.mangalsutras],
+  'ring-size-guide': ['yellow-rose-and-white-gold-bands', 'Three plain bands in yellow, rose and white gold, each set with one small stone'],
   'post-growth-treatment-explained': ['round-stone-on-grading-tray-under-daylight-lamp', 'A polished round stone on a white grading tray under a daylight lamp, with a loupe'],
 };
 /** The guide's top picture, or undefined for a new guide without one yet. */

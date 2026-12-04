@@ -231,7 +231,7 @@ export const POLICIES: Policy[] = [
     slug: 'privacy',
     title: 'Privacy policy',
     summary: 'What information we collect, why we use it, who we share it with, and your rights.',
-    keyPoints: ['No account needed, and our forms store nothing on our servers', 'Your shortlist, comparison, recently viewed items and currency stay in your own browser', 'No advertising or analytics cookies at present'],
+    keyPoints: ['No account needed, and our forms store nothing on our servers', 'Your shortlist, comparison, recently viewed items and currency stay in your own browser', site.analyticsToken ? 'No cookies: visits are counted by Cloudflare Web Analytics without identifying you' : 'No advertising or analytics cookies at present'],
     sections: [
       {
         id: 'who',
@@ -246,7 +246,9 @@ export const POLICIES: Policy[] = [
         body: [
           'You do not need an account to use this website. Our inquiry forms do not send or store anything on our servers: they only prepare a message that opens in WhatsApp or your email app.',
           'Your currency choice, your shortlist, the stones you compare and the items you recently viewed are saved in your own browser, on your device only. We cannot see them. You can clear them at any time in your browser settings.',
-          'This website does not use advertising or analytics cookies at present. If we add analytics, we will update this policy and ask for your consent where the law requires it.',
+          site.analyticsToken
+            ? 'We count visits with Cloudflare Web Analytics. It uses no cookies, does not identify you and does not follow you across other websites. It records the page viewed, the site you came from, and your browser, type of device and country, and shows us only totals.'
+            : 'This website does not use advertising or analytics cookies at present. If we add analytics, we will update this policy and ask for your consent where the law requires it.',
           'Our hosting provider may process technical data, such as your IP address, to deliver and protect the website.',
         ],
       },

@@ -178,7 +178,7 @@ Full details and the reasons behind each feature are in `competitor-research.md`
   - add and edit products, including bulk upload from Excel or CSV
   - mark stock as available, on hold, or sold, so a stone sold in your shop is shown as sold online
   - update prices
-- Search engine basics: page titles and descriptions, product data for Google, sitemap, Google Search Console, Google Analytics (counting every WhatsApp and email click)
+- Search engine basics: page titles and descriptions, product data for Google, sitemap, Google Search Console, and analytics. Built 4 December 2026: Cloudflare Web Analytics (no cookies), switched on by its token at launch. It counts visits, not WhatsApp and email clicks; counting clicks needs a tool with events (Plausible, or Google Analytics with consent)
 - Policy pages and seller details (see section 8)
 
 ### Phase 2: after launch
